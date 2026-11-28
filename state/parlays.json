@@ -1526,8 +1526,8 @@
   "model_prob": 0.2716,
   "ev": 1.088,
   "payout_units": 6.7,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLTOTAL-26NOV29NELAC-37",
@@ -1563,9 +1563,11 @@
     "price": 0.53,
     "model_prob": 0.68,
     "edge": 0.133,
-    "expected_end": "2026-11-28T18:00:00+00:00"
+    "expected_end": "2026-11-28T18:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-11-28T19:57:12.692279+00:00"
  },
  {
   "id": "PARLAY-202611280738-2",
