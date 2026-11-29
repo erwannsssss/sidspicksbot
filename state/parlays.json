@@ -56,48 +56,6 @@
   "graded": "2026-11-15T10:44:13.058560+00:00"
  },
  {
-  "id": "PARLAY-202611110114-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-11T01:14:25.946859+00:00",
-  "units": 1.0,
-  "price": 0.2423,
-  "model_prob": 0.3592,
-  "ev": 0.483,
-  "payout_units": 3.1,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXNCAAFTOTAL-26NOV14MICHORE-40",
-    "ticker": "KXNCAAFTOTAL-26NOV14MICHORE-40",
-    "side": "yes",
-    "market": "Over 39.5 points",
-    "matchup": "Michigan at Oregon",
-    "sport": "Football",
-    "price": 0.46,
-    "model_prob": 0.586,
-    "edge": 0.109,
-    "expected_end": "2026-11-14T23:00:00+00:00"
-   },
-   {
-    "id": "KXNCAAFSPREAD-26NOV14SYRNCST-SYR3:no",
-    "ticker": "KXNCAAFSPREAD-26NOV14SYRNCST-SYR3",
-    "side": "no",
-    "market": "No: Syracuse wins by over 2.5 points",
-    "matchup": "Syracuse at NC State",
-    "sport": "Football",
-    "price": 0.49,
-    "model_prob": 0.613,
-    "edge": 0.106,
-    "expected_end": "2026-11-14T23:00:00+00:00",
-    "result": "loss"
-   }
-  ],
-  "graded": "2026-11-14T22:19:50.644450+00:00"
- },
- {
   "id": "PARLAY-202611120155-1",
   "tier": "P",
   "sport": "Parlay",
@@ -1282,8 +1240,8 @@
   "model_prob": 0.2763,
   "ev": 0.927,
   "payout_units": 6.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26NOV28USCUCLA-UCLA3",
@@ -1295,7 +1253,8 @@
     "price": 0.28,
     "model_prob": 0.44,
     "edge": 0.146,
-    "expected_end": "2026-11-28T23:30:00+00:00"
+    "expected_end": "2026-11-28T23:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR6:no",
@@ -1307,9 +1266,11 @@
     "price": 0.47,
     "model_prob": 0.628,
     "edge": 0.141,
-    "expected_end": "2026-11-28T23:00:00+00:00"
+    "expected_end": "2026-11-28T23:00:00+00:00",
+    "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-11-29T01:15:03.189617+00:00"
  },
  {
   "id": "PARLAY-202611250525-2",
@@ -1389,7 +1350,8 @@
     "price": 0.47,
     "model_prob": 0.628,
     "edge": 0.141,
-    "expected_end": "2026-11-28T23:00:00+00:00"
+    "expected_end": "2026-11-28T23:00:00+00:00",
+    "result": "win"
    }
   ]
  },
@@ -1471,7 +1433,8 @@
     "price": 0.47,
     "model_prob": 0.628,
     "edge": 0.141,
-    "expected_end": "2026-11-28T23:00:00+00:00"
+    "expected_end": "2026-11-28T23:00:00+00:00",
+    "result": "win"
    }
   ]
  },
@@ -1486,8 +1449,8 @@
   "model_prob": 0.2816,
   "ev": 0.781,
   "payout_units": 5.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26NOV28USCUCLA-UCLA3",
@@ -1499,7 +1462,8 @@
     "price": 0.28,
     "model_prob": 0.44,
     "edge": 0.146,
-    "expected_end": "2026-11-28T23:30:00+00:00"
+    "expected_end": "2026-11-28T23:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26NOV28PURIND-IND22",
@@ -1513,7 +1477,8 @@
     "edge": 0.103,
     "expected_end": "2026-11-28T23:00:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-11-29T01:15:03.468194+00:00"
  },
  {
   "id": "PARLAY-202611280738-1",
@@ -1580,8 +1545,8 @@
   "model_prob": 0.2816,
   "ev": 0.781,
   "payout_units": 5.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26NOV28USCUCLA-UCLA3",
@@ -1593,7 +1558,8 @@
     "price": 0.28,
     "model_prob": 0.44,
     "edge": 0.146,
-    "expected_end": "2026-11-28T23:30:00+00:00"
+    "expected_end": "2026-11-28T23:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26NOV28PURIND-IND22",
@@ -1606,6 +1572,87 @@
     "model_prob": 0.64,
     "edge": 0.103,
     "expected_end": "2026-11-28T23:00:00+00:00"
+   }
+  ],
+  "graded": "2026-11-29T01:15:03.548164+00:00"
+ },
+ {
+  "id": "PARLAY-202611290115-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-11-29T01:15:04.892510+00:00",
+  "units": 1.0,
+  "price": 0.1684,
+  "model_prob": 0.2856,
+  "ev": 0.696,
+  "payout_units": 4.9,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLTOTAL-26NOV29NELAC-37",
+    "ticker": "KXNFLTOTAL-26NOV29NELAC-37",
+    "side": "yes",
+    "market": "Over 36.5 points",
+    "matchup": "NE at LAC",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.636,
+    "edge": 0.148,
+    "expected_end": "2026-11-30T04:20:00+00:00"
+   },
+   {
+    "id": "KXNFLGAME-26NOV29NYJMIA-MIA",
+    "ticker": "KXNFLGAME-26NOV29NYJMIA-MIA",
+    "side": "yes",
+    "market": "Miami to win",
+    "matchup": "NYJ at MIA",
+    "sport": "Football",
+    "price": 0.33,
+    "model_prob": 0.449,
+    "edge": 0.103,
+    "expected_end": "2026-11-29T21:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202611290115-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-11-29T01:15:04.892554+00:00",
+  "units": 1.0,
+  "price": 0.1591,
+  "model_prob": 0.2447,
+  "ev": 0.538,
+  "payout_units": 5.3,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXLIGAMXSPREAD-26NOV29CRALEO-CRA2",
+    "ticker": "KXLIGAMXSPREAD-26NOV29CRALEO-CRA2",
+    "side": "yes",
+    "market": "Reg Time: Cruz Azul wins by more than 1.5 goals",
+    "matchup": "Cruz Azul vs Leon",
+    "sport": "Soccer",
+    "price": 0.34,
+    "model_prob": 0.454,
+    "edge": 0.099,
+    "expected_end": "2026-11-30T06:00:00+00:00"
+   },
+   {
+    "id": "KXNFLTOTAL-26NOV29LVCLE-42",
+    "ticker": "KXNFLTOTAL-26NOV29LVCLE-42",
+    "side": "yes",
+    "market": "Over 41.5 points",
+    "matchup": "LV at CLE",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.539,
+    "edge": 0.092,
+    "expected_end": "2026-11-29T21:00:00+00:00"
    }
   ]
  }
