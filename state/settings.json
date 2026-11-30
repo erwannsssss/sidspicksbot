@@ -48,10 +48,10 @@
  "min_model_weight": 0.25,
  "weights": {
   "tennis": 0.28,
-  "soccer": 0.25,
+  "soccer": 0.4,
   "mlb": 0.5,
   "nfl": 0.25,
-  "cfb": 0.38
+  "cfb": 0.25
  },
  "horizon_hours": 24,
  "horizon": {
@@ -78,7 +78,8 @@
  "watch_per_type": 4,
  "odds_calls_per_day": 15,
  "disabled": [
-  "MLS"
+  "MLS",
+  "Serie A"
  ],
  "max_edge": 0.15,
  "starting_bankroll": 100.0,

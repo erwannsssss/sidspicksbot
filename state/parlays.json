@@ -1196,8 +1196,8 @@
   "model_prob": 0.2447,
   "ev": 0.538,
   "payout_units": 5.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXLIGAMXSPREAD-26NOV29CRALEO-CRA2",
@@ -1209,7 +1209,8 @@
     "price": 0.34,
     "model_prob": 0.454,
     "edge": 0.099,
-    "expected_end": "2026-11-30T06:00:00+00:00"
+    "expected_end": "2026-11-30T06:00:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLTOTAL-26NOV29LVCLE-42",
@@ -1221,9 +1222,11 @@
     "price": 0.43,
     "model_prob": 0.539,
     "edge": 0.092,
-    "expected_end": "2026-11-29T21:00:00+00:00"
+    "expected_end": "2026-11-29T21:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-11-30T13:25:51.303258+00:00"
  },
  {
   "id": "PARLAY-202611300240-1",
