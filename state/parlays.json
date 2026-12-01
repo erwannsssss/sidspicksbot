@@ -43,48 +43,6 @@
   "graded": "2026-11-18T02:52:26.291173+00:00"
  },
  {
-  "id": "PARLAY-202611160615-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-16T06:15:27.407229+00:00",
-  "units": 1.0,
-  "price": 0.2208,
-  "model_prob": 0.2811,
-  "ev": 0.273,
-  "payout_units": 3.5,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXNFLRSHYDS-26NOV16LACBAL-BALJBRISSETT7-10",
-    "ticker": "KXNFLRSHYDS-26NOV16LACBAL-BALJBRISSETT7-10",
-    "side": "yes",
-    "market": "Jacoby Brissett: 10+",
-    "matchup": "LAC at BAL",
-    "sport": "Football",
-    "price": 0.36,
-    "model_prob": 0.442,
-    "edge": 0.065,
-    "expected_end": "2026-11-17T04:15:00+00:00",
-    "result": "loss"
-   },
-   {
-    "id": "KXNCAAFGAME-26NOV18CMUBUFF-BUFF",
-    "ticker": "KXNCAAFGAME-26NOV18CMUBUFF-BUFF",
-    "side": "yes",
-    "market": "Buffalo to win",
-    "matchup": "Central Michigan at Buffalo",
-    "sport": "Football",
-    "price": 0.57,
-    "model_prob": 0.636,
-    "edge": 0.049,
-    "expected_end": "2026-11-18T23:00:00+00:00"
-   }
-  ],
-  "graded": "2026-11-17T09:08:20.492554+00:00"
- },
- {
   "id": "PARLAY-202611170047-1",
   "tier": "P",
   "sport": "Parlay",
@@ -1279,8 +1237,8 @@
   "model_prob": 0.2043,
   "ev": 0.5,
   "payout_units": 6.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXATPCHALLENGERMATCH-26NOV30KRUARN-ARN",
@@ -1292,7 +1250,8 @@
     "price": 0.22,
     "model_prob": 0.311,
     "edge": 0.079,
-    "expected_end": "2026-11-30T14:00:00+00:00"
+    "expected_end": "2026-11-30T14:00:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLRECYDS-26NOV30CARTB-TBTJOHNSON15-10",
@@ -1307,7 +1266,8 @@
     "expected_end": "2026-12-01T04:15:00+00:00",
     "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-12-01T23:45:08.547654+00:00"
  },
  {
   "id": "PARLAY-202612010439-1",
@@ -1345,7 +1305,8 @@
     "price": 0.54,
     "model_prob": 0.647,
     "edge": 0.09,
-    "expected_end": "2026-12-01T12:00:00+00:00"
+    "expected_end": "2026-12-01T12:00:00+00:00",
+    "result": "win"
    }
   ]
  },
