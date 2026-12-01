@@ -1304,7 +1304,88 @@
     "price": 0.57,
     "model_prob": 0.657,
     "edge": 0.07,
-    "expected_end": "2026-12-01T04:15:00+00:00"
+    "expected_end": "2026-12-01T04:15:00+00:00",
+    "result": "win"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612010439-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-01T04:39:57.597630+00:00",
+  "units": 1.0,
+  "price": 0.2492,
+  "model_prob": 0.3617,
+  "ev": 0.451,
+  "payout_units": 3.0,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXBRASILEIROGAME-26DEC02PALCFC-PAL",
+    "ticker": "KXBRASILEIROGAME-26DEC02PALCFC-PAL",
+    "side": "yes",
+    "market": "Palmeiras to win",
+    "matchup": "Palmeiras vs Coritiba",
+    "sport": "Soccer",
+    "price": 0.43,
+    "model_prob": 0.559,
+    "edge": 0.112,
+    "expected_end": "2026-12-03T03:30:00+00:00"
+   },
+   {
+    "id": "KXATPCHALLENGERMATCH-26DEC01BINZHU-BIN",
+    "ticker": "KXATPCHALLENGERMATCH-26DEC01BINZHU-BIN",
+    "side": "yes",
+    "market": "Alexander Binda to win",
+    "matchup": "2026 ATP Challenger Soma Bay",
+    "sport": "Tennis",
+    "price": 0.54,
+    "model_prob": 0.647,
+    "edge": 0.09,
+    "expected_end": "2026-12-01T12:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612010439-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-01T04:39:57.597660+00:00",
+  "units": 1.0,
+  "price": 0.1864,
+  "model_prob": 0.2807,
+  "ev": 0.506,
+  "payout_units": 4.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+    "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+    "side": "yes",
+    "market": "Cruzeiro to win",
+    "matchup": "Cruzeiro vs Internacional",
+    "sport": "Soccer",
+    "price": 0.4,
+    "model_prob": 0.515,
+    "edge": 0.103,
+    "expected_end": "2026-12-03T03:30:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC04LTGASO-GASO4",
+    "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO4",
+    "side": "yes",
+    "market": "Georgia Southern wins by over 3.5 points",
+    "matchup": "Louisiana Tech at Georgia Southern",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.545,
+    "edge": 0.098,
+    "expected_end": "2026-12-05T03:00:00+00:00"
    }
   ]
  }
