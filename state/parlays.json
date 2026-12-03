@@ -1112,8 +1112,8 @@
   "model_prob": 0.2879,
   "ev": 0.545,
   "payout_units": 4.4,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXBRASILEIROGAME-26DEC02PALCFC-PAL",
@@ -1125,7 +1125,8 @@
     "price": 0.43,
     "model_prob": 0.559,
     "edge": 0.112,
-    "expected_end": "2026-12-03T03:30:00+00:00"
+    "expected_end": "2026-12-03T03:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
@@ -1137,9 +1138,11 @@
     "price": 0.4,
     "model_prob": 0.515,
     "edge": 0.103,
-    "expected_end": "2026-12-03T03:30:00+00:00"
+    "expected_end": "2026-12-03T03:30:00+00:00",
+    "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-12-03T21:30:36.953296+00:00"
  },
  {
   "id": "PARLAY-202611300240-2",
@@ -1195,8 +1198,8 @@
   "model_prob": 0.3617,
   "ev": 0.451,
   "payout_units": 3.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXBRASILEIROGAME-26DEC02PALCFC-PAL",
@@ -1208,7 +1211,8 @@
     "price": 0.43,
     "model_prob": 0.559,
     "edge": 0.112,
-    "expected_end": "2026-12-03T03:30:00+00:00"
+    "expected_end": "2026-12-03T03:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXATPCHALLENGERMATCH-26DEC01BINZHU-BIN",
@@ -1223,7 +1227,8 @@
     "expected_end": "2026-12-01T12:00:00+00:00",
     "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-12-03T21:30:36.989214+00:00"
  },
  {
   "id": "PARLAY-202612010439-2",
@@ -1249,7 +1254,8 @@
     "price": 0.4,
     "model_prob": 0.515,
     "edge": 0.103,
-    "expected_end": "2026-12-03T03:30:00+00:00"
+    "expected_end": "2026-12-03T03:30:00+00:00",
+    "result": "win"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC04LTGASO-GASO4",
@@ -1316,8 +1322,8 @@
   "model_prob": 0.3499,
   "ev": 0.542,
   "payout_units": 3.4,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRECYDS-26DEC06JACCHI-CHISROUSH87-25:no",
@@ -1341,7 +1347,101 @@
     "price": 0.43,
     "model_prob": 0.559,
     "edge": 0.112,
-    "expected_end": "2026-12-03T03:30:00+00:00"
+    "expected_end": "2026-12-03T03:30:00+00:00",
+    "result": "loss"
+   }
+  ],
+  "graded": "2026-12-03T21:30:37.272105+00:00"
+ },
+ {
+  "id": "PARLAY-202612032130-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-03T21:30:38.627259+00:00",
+  "units": 1.0,
+  "price": 0.1544,
+  "model_prob": 0.3076,
+  "ev": 0.993,
+  "payout_units": 5.5,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
+    "ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80",
+    "side": "no",
+    "market": "Justin Jefferson: under 80",
+    "matchup": "CAR at MIN",
+    "sport": "Football",
+    "price": 0.48,
+    "model_prob": 0.645,
+    "edge": 0.147,
+    "expected_end": "2026-12-07T00:25:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC05UNDMER-UND4:no",
+    "ticker": "KXNCAAFSPREAD-26DEC05UNDMER-UND4",
+    "side": "no",
+    "market": "No: North Dakota wins by over 3.5 points",
+    "matchup": "North Dakota at Mercer",
+    "sport": "Football",
+    "price": 0.39,
+    "model_prob": 0.552,
+    "edge": 0.146,
+    "expected_end": "2026-12-05T20:00:00+00:00"
+   },
+   {
+    "id": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200:no",
+    "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200",
+    "side": "no",
+    "market": "Mason Rudolph: under 200",
+    "matchup": "HOU at PIT",
+    "sport": "Football",
+    "price": 0.75,
+    "model_prob": 0.864,
+    "edge": 0.101,
+    "expected_end": "2026-12-07T04:20:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612032130-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-03T21:30:38.627317+00:00",
+  "units": 1.0,
+  "price": 0.2042,
+  "model_prob": 0.3426,
+  "ev": 0.677,
+  "payout_units": 3.9,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
+    "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
+    "side": "yes",
+    "market": "Corey Kiner: 20+",
+    "matchup": "BUF at NE",
+    "sport": "Football",
+    "price": 0.42,
+    "model_prob": 0.571,
+    "edge": 0.134,
+    "expected_end": "2026-12-07T00:25:00+00:00"
+   },
+   {
+    "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
+    "ticker": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
+    "side": "yes",
+    "market": "Chris Olave: 60+",
+    "matchup": "GB at NO",
+    "sport": "Football",
+    "price": 0.45,
+    "model_prob": 0.6,
+    "edge": 0.133,
+    "expected_end": "2026-12-06T21:00:00+00:00"
    }
   ]
  }
