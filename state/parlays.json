@@ -1536,5 +1536,109 @@
     "expected_end": "2026-12-06T21:00:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612050253-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-05T02:53:55.302711+00:00",
+  "units": 1.0,
+  "price": 0.1544,
+  "model_prob": 0.3076,
+  "ev": 0.993,
+  "payout_units": 5.5,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
+    "ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80",
+    "side": "no",
+    "market": "Justin Jefferson: under 80",
+    "matchup": "CAR at MIN",
+    "sport": "Football",
+    "price": 0.48,
+    "model_prob": 0.645,
+    "edge": 0.147,
+    "expected_end": "2026-12-07T00:25:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC05UNDMER-UND4:no",
+    "ticker": "KXNCAAFSPREAD-26DEC05UNDMER-UND4",
+    "side": "no",
+    "market": "No: North Dakota wins by over 3.5 points",
+    "matchup": "North Dakota at Mercer",
+    "sport": "Football",
+    "price": 0.39,
+    "model_prob": 0.552,
+    "edge": 0.146,
+    "expected_end": "2026-12-05T20:00:00+00:00"
+   },
+   {
+    "id": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200:no",
+    "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200",
+    "side": "no",
+    "market": "Mason Rudolph: under 200",
+    "matchup": "HOU at PIT",
+    "sport": "Football",
+    "price": 0.75,
+    "model_prob": 0.864,
+    "edge": 0.101,
+    "expected_end": "2026-12-07T04:20:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612050253-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-05T02:53:55.302763+00:00",
+  "units": 1.0,
+  "price": 0.1098,
+  "model_prob": 0.2241,
+  "ev": 1.041,
+  "payout_units": 8.1,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
+    "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
+    "side": "yes",
+    "market": "Corey Kiner: 20+",
+    "matchup": "BUF at NE",
+    "sport": "Football",
+    "price": 0.42,
+    "model_prob": 0.571,
+    "edge": 0.134,
+    "expected_end": "2026-12-07T00:25:00+00:00"
+   },
+   {
+    "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
+    "ticker": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
+    "side": "yes",
+    "market": "Chris Olave: 60+",
+    "matchup": "GB at NO",
+    "sport": "Football",
+    "price": 0.45,
+    "model_prob": 0.6,
+    "edge": 0.133,
+    "expected_end": "2026-12-06T21:00:00+00:00"
+   },
+   {
+    "id": "KXEPLTOTAL-26DEC06EVEFUL-3:no",
+    "ticker": "KXEPLTOTAL-26DEC06EVEFUL-3",
+    "side": "no",
+    "market": "Under 2.5 goals scored",
+    "matchup": "Everton vs Fulham",
+    "sport": "Soccer",
+    "price": 0.52,
+    "model_prob": 0.654,
+    "edge": 0.117,
+    "expected_end": "2026-12-06T17:00:00+00:00"
+   }
+  ]
  }
 ]
