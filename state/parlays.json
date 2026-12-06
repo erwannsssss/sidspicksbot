@@ -142,60 +142,6 @@
   "graded": "2026-11-23T08:57:38.158488+00:00"
  },
  {
-  "id": "PARLAY-202611220018-1",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-22T00:18:55.652107+00:00",
-  "units": 1.0,
-  "price": 0.1804,
-  "model_prob": 0.2984,
-  "ev": 0.654,
-  "payout_units": 4.5,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXNFLRSHYDS-26NOV22MINSF-SFKBLACK26-30",
-    "ticker": "KXNFLRSHYDS-26NOV22MINSF-SFKBLACK26-30",
-    "side": "yes",
-    "market": "Kaelon Black: 30+",
-    "matchup": "MIN at SF",
-    "sport": "Football",
-    "price": 0.48,
-    "model_prob": 0.606,
-    "edge": 0.108,
-    "expected_end": "2026-11-23T04:20:00+00:00"
-   },
-   {
-    "id": "KXNFLRSHYDS-26NOV22NOCHI-NOTETIENNE3-30",
-    "ticker": "KXNFLRSHYDS-26NOV22NOCHI-NOTETIENNE3-30",
-    "side": "yes",
-    "market": "Travis Etienne Jr.: 30+",
-    "matchup": "NO at CHI",
-    "sport": "Football",
-    "price": 0.49,
-    "model_prob": 0.611,
-    "edge": 0.103,
-    "expected_end": "2026-11-22T21:00:00+00:00"
-   },
-   {
-    "id": "KXSUPERLIGSPREAD-26NOV22TRAEYU-TRA2",
-    "ticker": "KXSUPERLIGSPREAD-26NOV22TRAEYU-TRA2",
-    "side": "yes",
-    "market": "Trabzonspor wins by more than 1.5 goals",
-    "matchup": "Trabzonspor vs Eyupspor",
-    "sport": "Soccer",
-    "price": 0.7,
-    "model_prob": 0.806,
-    "edge": 0.092,
-    "expected_end": "2026-11-22T19:00:00+00:00",
-    "result": "loss"
-   }
-  ],
-  "graded": "2026-11-22T19:30:46.891935+00:00"
- },
- {
   "id": "PARLAY-202611220018-2",
   "tier": "P",
   "sport": "Parlay",
@@ -1348,8 +1294,8 @@
   "model_prob": 0.2241,
   "ev": 1.041,
   "payout_units": 8.1,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
@@ -1385,9 +1331,11 @@
     "price": 0.52,
     "model_prob": 0.654,
     "edge": 0.117,
-    "expected_end": "2026-12-06T17:00:00+00:00"
+    "expected_end": "2026-12-06T17:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-06T20:23:45.145421+00:00"
  },
  {
   "id": "PARLAY-202612060218-1",
@@ -1452,8 +1400,8 @@
   "model_prob": 0.2338,
   "ev": 0.961,
   "payout_units": 7.4,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
@@ -1489,8 +1437,10 @@
     "price": 0.52,
     "model_prob": 0.654,
     "edge": 0.117,
-    "expected_end": "2026-12-06T17:00:00+00:00"
+    "expected_end": "2026-12-06T17:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-06T20:23:45.391481+00:00"
  }
 ]
