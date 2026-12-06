@@ -185,49 +185,6 @@
   "graded": "2026-11-23T00:47:30.437487+00:00"
  },
  {
-  "id": "PARLAY-202611200216-1",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-20T02:16:13.395052+00:00",
-  "units": 1.0,
-  "price": 0.1388,
-  "model_prob": 0.244,
-  "ev": 0.758,
-  "payout_units": 6.2,
-  "status": "win",
-  "pnl": 6.2,
-  "legs": [
-   {
-    "id": "KXSERIEASPREAD-26NOV21LAZLEC-LAZ3",
-    "ticker": "KXSERIEASPREAD-26NOV21LAZLEC-LAZ3",
-    "side": "yes",
-    "market": "Lazio wins by more than 2.5 goals",
-    "matchup": "Lazio vs Lecce",
-    "sport": "Soccer",
-    "price": 0.25,
-    "model_prob": 0.386,
-    "edge": 0.122,
-    "expected_end": "2026-11-21T17:00:00+00:00",
-    "result": "win"
-   },
-   {
-    "id": "KXNCAAFTOTAL-26NOV21CHATALA-59:no",
-    "ticker": "KXNCAAFTOTAL-26NOV21CHATALA-59",
-    "side": "no",
-    "market": "Under 58.5 points",
-    "matchup": "Chattanooga at Alabama",
-    "sport": "Football",
-    "price": 0.51,
-    "model_prob": 0.632,
-    "edge": 0.104,
-    "expected_end": "2026-11-21T22:00:00+00:00",
-    "result": "win"
-   }
-  ],
-  "graded": "2026-11-22T00:18:54.837288+00:00"
- },
- {
   "id": "PARLAY-202611200216-2",
   "tier": "P",
   "sport": "Parlay",
@@ -269,49 +226,6 @@
    }
   ],
   "graded": "2026-11-23T08:57:38.158488+00:00"
- },
- {
-  "id": "PARLAY-202611210126-1",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-21T01:26:18.145474+00:00",
-  "units": 1.0,
-  "price": 0.1388,
-  "model_prob": 0.244,
-  "ev": 0.758,
-  "payout_units": 6.2,
-  "status": "win",
-  "pnl": 6.2,
-  "legs": [
-   {
-    "id": "KXSERIEASPREAD-26NOV21LAZLEC-LAZ3",
-    "ticker": "KXSERIEASPREAD-26NOV21LAZLEC-LAZ3",
-    "side": "yes",
-    "market": "Lazio wins by more than 2.5 goals",
-    "matchup": "Lazio vs Lecce",
-    "sport": "Soccer",
-    "price": 0.25,
-    "model_prob": 0.386,
-    "edge": 0.122,
-    "expected_end": "2026-11-21T17:00:00+00:00",
-    "result": "win"
-   },
-   {
-    "id": "KXNCAAFTOTAL-26NOV21CHATALA-59:no",
-    "ticker": "KXNCAAFTOTAL-26NOV21CHATALA-59",
-    "side": "no",
-    "market": "Under 58.5 points",
-    "matchup": "Chattanooga at Alabama",
-    "sport": "Football",
-    "price": 0.51,
-    "model_prob": 0.632,
-    "edge": 0.104,
-    "expected_end": "2026-11-21T22:00:00+00:00",
-    "result": "win"
-   }
-  ],
-  "graded": "2026-11-22T00:18:54.889799+00:00"
  },
  {
   "id": "PARLAY-202611220018-1",
@@ -1545,6 +1459,110 @@
     "price": 0.45,
     "model_prob": 0.6,
     "edge": 0.133,
+    "expected_end": "2026-12-06T21:00:00+00:00"
+   },
+   {
+    "id": "KXEPLTOTAL-26DEC06EVEFUL-3:no",
+    "ticker": "KXEPLTOTAL-26DEC06EVEFUL-3",
+    "side": "no",
+    "market": "Under 2.5 goals scored",
+    "matchup": "Everton vs Fulham",
+    "sport": "Soccer",
+    "price": 0.52,
+    "model_prob": 0.654,
+    "edge": 0.117,
+    "expected_end": "2026-12-06T17:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612060218-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-06T02:18:13.808687+00:00",
+  "units": 1.0,
+  "price": 0.1774,
+  "model_prob": 0.3344,
+  "ev": 0.885,
+  "payout_units": 4.6,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
+    "ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80",
+    "side": "no",
+    "market": "Justin Jefferson: under 80",
+    "matchup": "CAR at MIN",
+    "sport": "Football",
+    "price": 0.48,
+    "model_prob": 0.645,
+    "edge": 0.147,
+    "expected_end": "2026-12-07T00:25:00+00:00"
+   },
+   {
+    "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
+    "ticker": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
+    "side": "yes",
+    "market": "Chris Olave: 60+",
+    "matchup": "GB at NO",
+    "sport": "Football",
+    "price": 0.45,
+    "model_prob": 0.6,
+    "edge": 0.133,
+    "expected_end": "2026-12-06T21:00:00+00:00"
+   },
+   {
+    "id": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200:no",
+    "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200",
+    "side": "no",
+    "market": "Mason Rudolph: under 200",
+    "matchup": "HOU at PIT",
+    "sport": "Football",
+    "price": 0.75,
+    "model_prob": 0.864,
+    "edge": 0.101,
+    "expected_end": "2026-12-07T04:20:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612060218-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-06T02:18:13.808747+00:00",
+  "units": 1.0,
+  "price": 0.1192,
+  "model_prob": 0.2338,
+  "ev": 0.961,
+  "payout_units": 7.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
+    "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
+    "side": "yes",
+    "market": "Corey Kiner: 20+",
+    "matchup": "BUF at NE",
+    "sport": "Football",
+    "price": 0.42,
+    "model_prob": 0.571,
+    "edge": 0.134,
+    "expected_end": "2026-12-07T00:25:00+00:00"
+   },
+   {
+    "id": "KXNFLRECYDS-26DEC06JACCHI-CHISROUSH87-25:no",
+    "ticker": "KXNFLRECYDS-26DEC06JACCHI-CHISROUSH87-25",
+    "side": "no",
+    "market": "Sam Roush: under 25",
+    "matchup": "JAX at CHI",
+    "sport": "Football",
+    "price": 0.49,
+    "model_prob": 0.626,
+    "edge": 0.119,
     "expected_end": "2026-12-06T21:00:00+00:00"
    },
    {
