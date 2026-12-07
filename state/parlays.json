@@ -56,49 +56,6 @@
   "graded": "2026-11-23T08:57:38.114216+00:00"
  },
  {
-  "id": "PARLAY-202611190233-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-19T02:33:15.877556+00:00",
-  "units": 1.0,
-  "price": 0.2032,
-  "model_prob": 0.3065,
-  "ev": 0.509,
-  "payout_units": 3.9,
-  "status": "win",
-  "pnl": 3.92,
-  "legs": [
-   {
-    "id": "KXNFLTOTAL-26NOV22LVDEN-44",
-    "ticker": "KXNFLTOTAL-26NOV22LVDEN-44",
-    "side": "yes",
-    "market": "Over 43.5 points",
-    "matchup": "LV at DEN",
-    "sport": "Football",
-    "price": 0.4,
-    "model_prob": 0.524,
-    "edge": 0.107,
-    "expected_end": "2026-11-23T00:25:00+00:00",
-    "result": "win"
-   },
-   {
-    "id": "KXNCAAFTOTAL-26NOV21HOUWVU-70:no",
-    "ticker": "KXNCAAFTOTAL-26NOV21HOUWVU-70",
-    "side": "no",
-    "market": "Under 69.5 points",
-    "matchup": "Houston at West Virginia",
-    "sport": "Football",
-    "price": 0.47,
-    "model_prob": 0.585,
-    "edge": 0.098,
-    "expected_end": "2026-11-21T23:00:00+00:00",
-    "result": "win"
-   }
-  ],
-  "graded": "2026-11-23T00:47:30.437487+00:00"
- },
- {
   "id": "PARLAY-202611200216-2",
   "tier": "P",
   "sport": "Parlay",
@@ -973,8 +930,8 @@
   "model_prob": 0.3426,
   "ev": 0.677,
   "payout_units": 3.9,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
@@ -986,7 +943,8 @@
     "price": 0.42,
     "model_prob": 0.571,
     "edge": 0.134,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
@@ -998,9 +956,11 @@
     "price": 0.45,
     "model_prob": 0.6,
     "edge": 0.133,
-    "expected_end": "2026-12-06T21:00:00+00:00"
+    "expected_end": "2026-12-06T21:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.349784+00:00"
  },
  {
   "id": "PARLAY-202612022126-2",
@@ -1055,8 +1015,8 @@
   "model_prob": 0.3076,
   "ev": 0.993,
   "payout_units": 5.5,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
@@ -1068,7 +1028,8 @@
     "price": 0.48,
     "model_prob": 0.645,
     "edge": 0.147,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC05UNDMER-UND4:no",
@@ -1095,7 +1056,8 @@
     "edge": 0.101,
     "expected_end": "2026-12-07T04:20:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.415905+00:00"
  },
  {
   "id": "PARLAY-202612032130-2",
@@ -1108,8 +1070,8 @@
   "model_prob": 0.3426,
   "ev": 0.677,
   "payout_units": 3.9,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
@@ -1121,7 +1083,8 @@
     "price": 0.42,
     "model_prob": 0.571,
     "edge": 0.134,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
@@ -1133,9 +1096,11 @@
     "price": 0.45,
     "model_prob": 0.6,
     "edge": 0.133,
-    "expected_end": "2026-12-06T21:00:00+00:00"
+    "expected_end": "2026-12-06T21:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.469458+00:00"
  },
  {
   "id": "PARLAY-202612041102-1",
@@ -1148,8 +1113,8 @@
   "model_prob": 0.3076,
   "ev": 0.993,
   "payout_units": 5.5,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
@@ -1161,7 +1126,8 @@
     "price": 0.48,
     "model_prob": 0.645,
     "edge": 0.147,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC05UNDMER-UND4:no",
@@ -1188,7 +1154,8 @@
     "edge": 0.101,
     "expected_end": "2026-12-07T04:20:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.516279+00:00"
  },
  {
   "id": "PARLAY-202612041102-2",
@@ -1201,8 +1168,8 @@
   "model_prob": 0.3426,
   "ev": 0.677,
   "payout_units": 3.9,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20",
@@ -1214,7 +1181,8 @@
     "price": 0.42,
     "model_prob": 0.571,
     "edge": 0.134,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
@@ -1226,9 +1194,11 @@
     "price": 0.45,
     "model_prob": 0.6,
     "edge": 0.133,
-    "expected_end": "2026-12-06T21:00:00+00:00"
+    "expected_end": "2026-12-06T21:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.561109+00:00"
  },
  {
   "id": "PARLAY-202612050253-1",
@@ -1241,8 +1211,8 @@
   "model_prob": 0.3076,
   "ev": 0.993,
   "payout_units": 5.5,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
@@ -1254,7 +1224,8 @@
     "price": 0.48,
     "model_prob": 0.645,
     "edge": 0.147,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC05UNDMER-UND4:no",
@@ -1281,7 +1252,8 @@
     "edge": 0.101,
     "expected_end": "2026-12-07T04:20:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.607042+00:00"
  },
  {
   "id": "PARLAY-202612050253-2",
@@ -1348,8 +1320,8 @@
   "model_prob": 0.3344,
   "ev": 0.885,
   "payout_units": 4.6,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80:no",
@@ -1361,7 +1333,8 @@
     "price": 0.48,
     "model_prob": 0.645,
     "edge": 0.147,
-    "expected_end": "2026-12-07T00:25:00+00:00"
+    "expected_end": "2026-12-07T00:25:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-60",
@@ -1373,7 +1346,8 @@
     "price": 0.45,
     "model_prob": 0.6,
     "edge": 0.133,
-    "expected_end": "2026-12-06T21:00:00+00:00"
+    "expected_end": "2026-12-06T21:00:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200:no",
@@ -1387,7 +1361,8 @@
     "edge": 0.101,
     "expected_end": "2026-12-07T04:20:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-07T02:28:49.673583+00:00"
  },
  {
   "id": "PARLAY-202612060218-2",
@@ -1442,5 +1417,85 @@
    }
   ],
   "graded": "2026-12-06T20:23:45.391481+00:00"
+ },
+ {
+  "id": "PARLAY-202612070228-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-07T02:28:52.540606+00:00",
+  "units": 1.0,
+  "price": 0.1788,
+  "model_prob": 0.263,
+  "ev": 0.471,
+  "payout_units": 4.6,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-2",
+    "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-2",
+    "side": "yes",
+    "market": "Dak Prescott: 2+",
+    "matchup": "DAL at SEA",
+    "sport": "Football",
+    "price": 0.5,
+    "model_prob": 0.606,
+    "edge": 0.089,
+    "expected_end": "2026-12-08T04:15:00+00:00"
+   },
+   {
+    "id": "KXUCLSPREAD-26DEC08BARMCI-BAR2",
+    "ticker": "KXUCLSPREAD-26DEC08BARMCI-BAR2",
+    "side": "yes",
+    "market": "Barcelona wins by more than 1.5 goals",
+    "matchup": "Barcelona vs Manchester City",
+    "sport": "Soccer",
+    "price": 0.33,
+    "model_prob": 0.434,
+    "edge": 0.088,
+    "expected_end": "2026-12-08T23:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612070228-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-07T02:28:52.540651+00:00",
+  "units": 1.0,
+  "price": 0.0879,
+  "model_prob": 0.1341,
+  "ev": 0.526,
+  "payout_units": 10.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXLALIGAGAME-26DEC09RVCATH-RVC",
+    "ticker": "KXLALIGAGAME-26DEC09RVCATH-RVC",
+    "side": "yes",
+    "market": "Vallecano to win",
+    "matchup": "Vallecano vs Bilbao",
+    "sport": "Soccer",
+    "price": 0.21,
+    "model_prob": 0.3,
+    "edge": 0.079,
+    "expected_end": "2026-12-09T22:00:00+00:00"
+   },
+   {
+    "id": "KXNFLSPREAD-26DEC10MINNE-MIN3:no",
+    "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN3",
+    "side": "no",
+    "market": "No: Minnesota wins by over 2.5 points",
+    "matchup": "MIN at NE",
+    "sport": "Football",
+    "price": 0.38,
+    "model_prob": 0.447,
+    "edge": 0.05,
+    "expected_end": "2026-12-11T04:15:00+00:00"
+   }
+  ]
  }
 ]
