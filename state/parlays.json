@@ -1356,5 +1356,85 @@
     "expected_end": "2026-12-11T04:15:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612080330-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-08T03:30:28.795277+00:00",
+  "units": 1.0,
+  "price": 0.1052,
+  "model_prob": 0.1771,
+  "ev": 0.684,
+  "payout_units": 8.5,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXATPCHALLENGERMATCH-26DEC08VASPIE-VAS",
+    "ticker": "KXATPCHALLENGERMATCH-26DEC08VASPIE-VAS",
+    "side": "yes",
+    "market": "Jacopo Vasami to win",
+    "matchup": "",
+    "sport": "Tennis",
+    "price": 0.29,
+    "model_prob": 0.408,
+    "edge": 0.104,
+    "expected_end": "2026-12-08T13:10:00+00:00"
+   },
+   {
+    "id": "KXUCLSPREAD-26DEC08BARMCI-BAR2",
+    "ticker": "KXUCLSPREAD-26DEC08BARMCI-BAR2",
+    "side": "yes",
+    "market": "Barcelona wins by more than 1.5 goals",
+    "matchup": "Barcelona vs Manchester City",
+    "sport": "Soccer",
+    "price": 0.33,
+    "model_prob": 0.434,
+    "edge": 0.088,
+    "expected_end": "2026-12-08T23:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612080330-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-08T03:30:28.795308+00:00",
+  "units": 1.0,
+  "price": 0.1623,
+  "model_prob": 0.2267,
+  "ev": 0.397,
+  "payout_units": 5.2,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXUCLSPREAD-26DEC08VIKFEY-VIK2",
+    "ticker": "KXUCLSPREAD-26DEC08VIKFEY-VIK2",
+    "side": "yes",
+    "market": "Viking wins by more than 1.5 goals",
+    "matchup": "Viking vs Feyenoord",
+    "sport": "Soccer",
+    "price": 0.25,
+    "model_prob": 0.343,
+    "edge": 0.08,
+    "expected_end": "2026-12-08T20:45:00+00:00"
+   },
+   {
+    "id": "KXEFLCHAMPIONSHIPGAME-26DEC08WBACAR-WBA",
+    "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC08WBACAR-WBA",
+    "side": "yes",
+    "market": "West Bromwich to win",
+    "matchup": "West Bromwich vs Cardiff",
+    "sport": "Soccer",
+    "price": 0.6,
+    "model_prob": 0.661,
+    "edge": 0.044,
+    "expected_end": "2026-12-08T22:45:00+00:00"
+   }
+  ]
  }
 ]
