@@ -1288,8 +1288,8 @@
   "model_prob": 0.263,
   "ev": 0.471,
   "payout_units": 4.6,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-2",
@@ -1301,7 +1301,8 @@
     "price": 0.5,
     "model_prob": 0.606,
     "edge": 0.089,
-    "expected_end": "2026-12-08T04:15:00+00:00"
+    "expected_end": "2026-12-08T04:15:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXUCLSPREAD-26DEC08BARMCI-BAR2",
@@ -1315,7 +1316,8 @@
     "edge": 0.088,
     "expected_end": "2026-12-08T23:00:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-08T15:25:59.336260+00:00"
  },
  {
   "id": "PARLAY-202612070228-2",
@@ -1368,8 +1370,8 @@
   "model_prob": 0.1771,
   "ev": 0.684,
   "payout_units": 8.5,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXATPCHALLENGERMATCH-26DEC08VASPIE-VAS",
@@ -1381,7 +1383,8 @@
     "price": 0.29,
     "model_prob": 0.408,
     "edge": 0.104,
-    "expected_end": "2026-12-08T13:10:00+00:00"
+    "expected_end": "2026-12-08T13:10:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXUCLSPREAD-26DEC08BARMCI-BAR2",
@@ -1395,7 +1398,8 @@
     "edge": 0.088,
     "expected_end": "2026-12-08T23:00:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-08T15:25:59.453566+00:00"
  },
  {
   "id": "PARLAY-202612080330-2",
