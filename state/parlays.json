@@ -1,48 +1,5 @@
 [
  {
-  "id": "PARLAY-202611220018-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-22T00:18:55.652145+00:00",
-  "units": 1.0,
-  "price": 0.2406,
-  "model_prob": 0.3511,
-  "ev": 0.459,
-  "payout_units": 3.2,
-  "status": "win",
-  "pnl": 3.16,
-  "legs": [
-   {
-    "id": "KXNFLTOTAL-26NOV22LVDEN-44",
-    "ticker": "KXNFLTOTAL-26NOV22LVDEN-44",
-    "side": "yes",
-    "market": "Over 43.5 points",
-    "matchup": "LV at DEN",
-    "sport": "Football",
-    "price": 0.4,
-    "model_prob": 0.524,
-    "edge": 0.107,
-    "expected_end": "2026-11-23T00:25:00+00:00",
-    "result": "win"
-   },
-   {
-    "id": "KXUCLSPREAD-26NOV24ARSBVB-ARS2:no",
-    "ticker": "KXUCLSPREAD-26NOV24ARSBVB-ARS2",
-    "side": "no",
-    "market": "No: Arsenal wins by more than 1.5 goals",
-    "matchup": "Arsenal vs Dortmund",
-    "sport": "Soccer",
-    "price": 0.56,
-    "model_prob": 0.67,
-    "edge": 0.093,
-    "expected_end": "2026-11-24T23:00:00+00:00",
-    "result": "win"
-   }
-  ],
-  "graded": "2026-11-24T22:21:35.820502+00:00"
- },
- {
   "id": "PARLAY-202611230047-1",
   "tier": "P",
   "sport": "Parlay",
@@ -125,49 +82,6 @@
    }
   ],
   "graded": "2026-11-26T01:47:46.519111+00:00"
- },
- {
-  "id": "PARLAY-202611240945-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-24T09:45:59.206636+00:00",
-  "units": 1.0,
-  "price": 0.2523,
-  "model_prob": 0.3692,
-  "ev": 0.463,
-  "payout_units": 3.0,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXUCLSPREAD-26NOV24BOGASK-BOG2",
-    "ticker": "KXUCLSPREAD-26NOV24BOGASK-BOG2",
-    "side": "yes",
-    "market": "Bodoe/Glimt wins by more than 1.5 goals",
-    "matchup": "Bodoe/Glimt vs LASK",
-    "sport": "Soccer",
-    "price": 0.42,
-    "model_prob": 0.551,
-    "edge": 0.114,
-    "expected_end": "2026-11-24T20:45:00+00:00",
-    "result": "loss"
-   },
-   {
-    "id": "KXUCLSPREAD-26NOV24ARSBVB-ARS2:no",
-    "ticker": "KXUCLSPREAD-26NOV24ARSBVB-ARS2",
-    "side": "no",
-    "market": "No: Arsenal wins by more than 1.5 goals",
-    "matchup": "Arsenal vs Dortmund",
-    "sport": "Soccer",
-    "price": 0.56,
-    "model_prob": 0.67,
-    "edge": 0.093,
-    "expected_end": "2026-11-24T23:00:00+00:00",
-    "result": "win"
-   }
-  ],
-  "graded": "2026-11-24T22:21:36.365453+00:00"
  },
  {
   "id": "PARLAY-202611250525-1",
@@ -1412,8 +1326,8 @@
   "model_prob": 0.2267,
   "ev": 0.397,
   "payout_units": 5.2,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXUCLSPREAD-26DEC08VIKFEY-VIK2",
@@ -1425,7 +1339,8 @@
     "price": 0.25,
     "model_prob": 0.343,
     "edge": 0.08,
-    "expected_end": "2026-12-08T20:45:00+00:00"
+    "expected_end": "2026-12-08T20:45:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXEFLCHAMPIONSHIPGAME-26DEC08WBACAR-WBA",
@@ -1437,7 +1352,89 @@
     "price": 0.6,
     "model_prob": 0.661,
     "edge": 0.044,
-    "expected_end": "2026-12-08T22:45:00+00:00"
+    "expected_end": "2026-12-08T22:45:00+00:00",
+    "result": "loss"
+   }
+  ],
+  "graded": "2026-12-09T01:50:41.070268+00:00"
+ },
+ {
+  "id": "PARLAY-202612090150-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-09T01:50:41.575833+00:00",
+  "units": 1.0,
+  "price": 0.0969,
+  "model_prob": 0.2001,
+  "ev": 1.066,
+  "payout_units": 9.3,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
+    "ticker": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
+    "side": "yes",
+    "market": "Navy over 27.5 points",
+    "matchup": "Navy at Army",
+    "sport": "Football",
+    "price": 0.21,
+    "model_prob": 0.358,
+    "edge": 0.137,
+    "expected_end": "2026-12-12T23:00:00+00:00"
+   },
+   {
+    "id": "KXUCLGAME-26DEC09ASKFEN-FEN",
+    "ticker": "KXUCLGAME-26DEC09ASKFEN-FEN",
+    "side": "yes",
+    "market": "Fenerbahce to win",
+    "matchup": "LASK vs Fenerbahce",
+    "sport": "Soccer",
+    "price": 0.42,
+    "model_prob": 0.559,
+    "edge": 0.122,
+    "expected_end": "2026-12-09T23:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612090150-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-09T01:50:41.575865+00:00",
+  "units": 1.0,
+  "price": 0.2159,
+  "model_prob": 0.301,
+  "ev": 0.394,
+  "payout_units": 3.6,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXATPCHALLENGERMATCH-26DEC08HONJON-JON",
+    "ticker": "KXATPCHALLENGERMATCH-26DEC08HONJON-JON",
+    "side": "yes",
+    "market": "Maximus Jones to win",
+    "matchup": "",
+    "sport": "Tennis",
+    "price": 0.34,
+    "model_prob": 0.452,
+    "edge": 0.096,
+    "expected_end": "2026-12-09T06:30:00+00:00"
+   },
+   {
+    "id": "KXUCLSPREAD-26DEC09LFCFCP-LFC2:no",
+    "ticker": "KXUCLSPREAD-26DEC09LFCFCP-LFC2",
+    "side": "no",
+    "market": "No: Liverpool wins by more than 1.5 goals",
+    "matchup": "Liverpool vs Porto",
+    "sport": "Soccer",
+    "price": 0.59,
+    "model_prob": 0.666,
+    "edge": 0.059,
+    "expected_end": "2026-12-09T23:00:00+00:00"
    }
   ]
  }
