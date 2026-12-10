@@ -1,89 +1,5 @@
 [
  {
-  "id": "PARLAY-202611230047-1",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-23T00:47:31.214855+00:00",
-  "units": 1.0,
-  "price": 0.2104,
-  "model_prob": 0.3355,
-  "ev": 0.594,
-  "payout_units": 3.8,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXUCLGAME-26NOV25SPOMUN-SPO",
-    "ticker": "KXUCLGAME-26NOV25SPOMUN-SPO",
-    "side": "yes",
-    "market": "Sporting CP to win",
-    "matchup": "Sporting CP vs Manchester United",
-    "sport": "Soccer",
-    "price": 0.39,
-    "model_prob": 0.53,
-    "edge": 0.123,
-    "expected_end": "2026-11-25T23:00:00+00:00",
-    "result": "loss"
-   },
-   {
-    "id": "KXNFLTOTAL-26NOV26CHIDET-56:no",
-    "ticker": "KXNFLTOTAL-26NOV26CHIDET-56",
-    "side": "no",
-    "market": "Under 55.5 points",
-    "matchup": "CHI at DET",
-    "sport": "Football",
-    "price": 0.5,
-    "model_prob": 0.633,
-    "edge": 0.116,
-    "expected_end": "2026-11-26T21:00:00+00:00"
-   }
-  ],
-  "graded": "2026-11-26T01:47:46.414292+00:00"
- },
- {
-  "id": "PARLAY-202611240945-1",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-24T09:45:59.206599+00:00",
-  "units": 1.0,
-  "price": 0.2104,
-  "model_prob": 0.3355,
-  "ev": 0.594,
-  "payout_units": 3.8,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXUCLGAME-26NOV25SPOMUN-SPO",
-    "ticker": "KXUCLGAME-26NOV25SPOMUN-SPO",
-    "side": "yes",
-    "market": "Sporting CP to win",
-    "matchup": "Sporting CP vs Manchester United",
-    "sport": "Soccer",
-    "price": 0.39,
-    "model_prob": 0.53,
-    "edge": 0.123,
-    "expected_end": "2026-11-25T23:00:00+00:00",
-    "result": "loss"
-   },
-   {
-    "id": "KXNFLTOTAL-26NOV26CHIDET-56:no",
-    "ticker": "KXNFLTOTAL-26NOV26CHIDET-56",
-    "side": "no",
-    "market": "Under 55.5 points",
-    "matchup": "CHI at DET",
-    "sport": "Football",
-    "price": 0.5,
-    "model_prob": 0.633,
-    "edge": 0.116,
-    "expected_end": "2026-11-26T21:00:00+00:00"
-   }
-  ],
-  "graded": "2026-11-26T01:47:46.519111+00:00"
- },
- {
   "id": "PARLAY-202611250525-1",
   "tier": "P",
   "sport": "Parlay",
@@ -125,48 +41,6 @@
    }
   ],
   "graded": "2026-11-29T01:15:03.189617+00:00"
- },
- {
-  "id": "PARLAY-202611250525-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-11-25T05:25:07.438069+00:00",
-  "units": 1.0,
-  "price": 0.2104,
-  "model_prob": 0.3355,
-  "ev": 0.594,
-  "payout_units": 3.8,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXUCLGAME-26NOV25SPOMUN-SPO",
-    "ticker": "KXUCLGAME-26NOV25SPOMUN-SPO",
-    "side": "yes",
-    "market": "Sporting CP to win",
-    "matchup": "Sporting CP vs Manchester United",
-    "sport": "Soccer",
-    "price": 0.39,
-    "model_prob": 0.53,
-    "edge": 0.123,
-    "expected_end": "2026-11-25T23:00:00+00:00",
-    "result": "loss"
-   },
-   {
-    "id": "KXNFLTOTAL-26NOV26CHIDET-56:no",
-    "ticker": "KXNFLTOTAL-26NOV26CHIDET-56",
-    "side": "no",
-    "market": "Under 55.5 points",
-    "matchup": "CHI at DET",
-    "sport": "Football",
-    "price": 0.5,
-    "model_prob": 0.633,
-    "edge": 0.116,
-    "expected_end": "2026-11-26T21:00:00+00:00"
-   }
-  ],
-  "graded": "2026-11-26T01:47:46.811291+00:00"
  },
  {
   "id": "PARLAY-202611260147-1",
@@ -1244,8 +1118,8 @@
   "model_prob": 0.1341,
   "ev": 0.526,
   "payout_units": 10.4,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXLALIGAGAME-26DEC09RVCATH-RVC",
@@ -1257,7 +1131,8 @@
     "price": 0.21,
     "model_prob": 0.3,
     "edge": 0.079,
-    "expected_end": "2026-12-09T22:00:00+00:00"
+    "expected_end": "2026-12-09T22:00:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNFLSPREAD-26DEC10MINNE-MIN3:no",
@@ -1271,7 +1146,8 @@
     "edge": 0.05,
     "expected_end": "2026-12-11T04:15:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-10T05:41:49.302035+00:00"
  },
  {
   "id": "PARLAY-202612080330-1",
@@ -1369,8 +1245,8 @@
   "model_prob": 0.2001,
   "ev": 1.066,
   "payout_units": 9.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
@@ -1394,9 +1270,11 @@
     "price": 0.42,
     "model_prob": 0.559,
     "edge": 0.122,
-    "expected_end": "2026-12-09T23:00:00+00:00"
+    "expected_end": "2026-12-09T23:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-10T05:41:49.489711+00:00"
  },
  {
   "id": "PARLAY-202612090150-2",
@@ -1409,8 +1287,8 @@
   "model_prob": 0.301,
   "ev": 0.394,
   "payout_units": 3.6,
-  "status": "pending",
-  "pnl": null,
+  "status": "win",
+  "pnl": 3.63,
   "legs": [
    {
     "id": "KXATPCHALLENGERMATCH-26DEC08HONJON-JON",
@@ -1435,7 +1313,89 @@
     "price": 0.59,
     "model_prob": 0.666,
     "edge": 0.059,
-    "expected_end": "2026-12-09T23:00:00+00:00"
+    "expected_end": "2026-12-09T23:00:00+00:00",
+    "result": "win"
+   }
+  ],
+  "graded": "2026-12-10T05:41:49.584509+00:00"
+ },
+ {
+  "id": "PARLAY-202612100541-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-10T05:41:51.473983+00:00",
+  "units": 1.0,
+  "price": 0.1191,
+  "model_prob": 0.237,
+  "ev": 0.99,
+  "payout_units": 7.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
+    "ticker": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
+    "side": "yes",
+    "market": "Navy over 27.5 points",
+    "matchup": "Navy at Army",
+    "sport": "Football",
+    "price": 0.21,
+    "model_prob": 0.358,
+    "edge": 0.137,
+    "expected_end": "2026-12-12T23:00:00+00:00"
+   },
+   {
+    "id": "KXLALIGASPREAD-26DEC12MCFBAR-BAR3",
+    "ticker": "KXLALIGASPREAD-26DEC12MCFBAR-BAR3",
+    "side": "yes",
+    "market": "Barcelona wins by more than 2.5 goals",
+    "matchup": "Malaga vs Barcelona",
+    "sport": "Soccer",
+    "price": 0.52,
+    "model_prob": 0.662,
+    "edge": 0.124,
+    "expected_end": "2026-12-12T20:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612100541-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-10T05:41:51.474019+00:00",
+  "units": 1.0,
+  "price": 0.2465,
+  "model_prob": 0.3661,
+  "ev": 0.485,
+  "payout_units": 3.1,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
+    "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
+    "side": "yes",
+    "market": "Emmett Johnson: 10+",
+    "matchup": "KC at CIN",
+    "sport": "Football",
+    "price": 0.51,
+    "model_prob": 0.64,
+    "edge": 0.112,
+    "expected_end": "2026-12-14T00:25:00+00:00"
+   },
+   {
+    "id": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
+    "ticker": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
+    "side": "yes",
+    "market": "Cleveland over 20.5 points",
+    "matchup": "ATL at CLE",
+    "sport": "Football",
+    "price": 0.45,
+    "model_prob": 0.572,
+    "edge": 0.104,
+    "expected_end": "2026-12-13T21:00:00+00:00"
    }
   ]
  }
