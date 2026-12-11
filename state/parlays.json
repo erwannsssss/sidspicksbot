@@ -1356,5 +1356,85 @@
     "expected_end": "2026-12-13T21:00:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612111203-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-11T12:03:17.583545+00:00",
+  "units": 1.0,
+  "price": 0.1191,
+  "model_prob": 0.237,
+  "ev": 0.99,
+  "payout_units": 7.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
+    "ticker": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
+    "side": "yes",
+    "market": "Navy over 27.5 points",
+    "matchup": "Navy at Army",
+    "sport": "Football",
+    "price": 0.21,
+    "model_prob": 0.358,
+    "edge": 0.137,
+    "expected_end": "2026-12-12T23:00:00+00:00"
+   },
+   {
+    "id": "KXLALIGASPREAD-26DEC12MCFBAR-BAR3",
+    "ticker": "KXLALIGASPREAD-26DEC12MCFBAR-BAR3",
+    "side": "yes",
+    "market": "Barcelona wins by more than 2.5 goals",
+    "matchup": "Malaga vs Barcelona",
+    "sport": "Soccer",
+    "price": 0.52,
+    "model_prob": 0.662,
+    "edge": 0.124,
+    "expected_end": "2026-12-12T20:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612111203-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-11T12:03:17.583588+00:00",
+  "units": 1.0,
+  "price": 0.2465,
+  "model_prob": 0.3661,
+  "ev": 0.485,
+  "payout_units": 3.1,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
+    "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
+    "side": "yes",
+    "market": "Emmett Johnson: 10+",
+    "matchup": "KC at CIN",
+    "sport": "Football",
+    "price": 0.51,
+    "model_prob": 0.64,
+    "edge": 0.112,
+    "expected_end": "2026-12-14T00:25:00+00:00"
+   },
+   {
+    "id": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
+    "ticker": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
+    "side": "yes",
+    "market": "Cleveland over 20.5 points",
+    "matchup": "ATL at CLE",
+    "sport": "Football",
+    "price": 0.45,
+    "model_prob": 0.572,
+    "edge": 0.104,
+    "expected_end": "2026-12-13T21:00:00+00:00"
+   }
+  ]
  }
 ]
