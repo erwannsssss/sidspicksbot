@@ -1424,5 +1424,85 @@
     "expected_end": "2026-12-19T20:00:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612180127-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-18T01:27:27.245606+00:00",
+  "units": 1.0,
+  "price": 0.1946,
+  "model_prob": 0.3435,
+  "ev": 0.765,
+  "payout_units": 4.1,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX14:no",
+    "ticker": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX14",
+    "side": "no",
+    "market": "No: Texas wins by over 13.5 points",
+    "matchup": "Boise State at Texas",
+    "sport": "Football",
+    "price": 0.36,
+    "model_prob": 0.522,
+    "edge": 0.146,
+    "expected_end": "2026-12-19T23:30:00+00:00"
+   },
+   {
+    "id": "KXLALIGATOTAL-26DEC19BARRSO-5",
+    "ticker": "KXLALIGATOTAL-26DEC19BARRSO-5",
+    "side": "yes",
+    "market": "Over 4.5 goals scored",
+    "matchup": "Barcelona vs Real Sociedad",
+    "sport": "Soccer",
+    "price": 0.5,
+    "model_prob": 0.658,
+    "edge": 0.141,
+    "expected_end": "2026-12-19T23:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612180127-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-18T01:27:27.245644+00:00",
+  "units": 1.0,
+  "price": 0.2314,
+  "model_prob": 0.36,
+  "ev": 0.556,
+  "payout_units": 3.3,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFTOTAL-26DEC19IOWATENN-39",
+    "ticker": "KXNCAAFTOTAL-26DEC19IOWATENN-39",
+    "side": "yes",
+    "market": "Over 38.5 points",
+    "matchup": "Iowa at Tennessee",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.566,
+    "edge": 0.119,
+    "expected_end": "2026-12-19T20:00:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST14:no",
+    "ticker": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST14",
+    "side": "no",
+    "market": "No: Texas St. wins by over 13.5 points",
+    "matchup": "Western Michigan at Texas State",
+    "sport": "Football",
+    "price": 0.5,
+    "model_prob": 0.636,
+    "edge": 0.118,
+    "expected_end": "2026-12-21T22:30:00+00:00"
+   }
+  ]
  }
 ]
