@@ -1276,8 +1276,8 @@
   "model_prob": 0.1984,
   "ev": 1.176,
   "payout_units": 10.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX14:no",
@@ -1301,9 +1301,11 @@
     "price": 0.23,
     "model_prob": 0.38,
     "edge": 0.137,
-    "expected_end": "2026-12-18T04:15:00+00:00"
+    "expected_end": "2026-12-18T04:15:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-18T08:05:12.056464+00:00"
  },
  {
   "id": "PARLAY-202612160742-2",
@@ -1396,8 +1398,8 @@
   "model_prob": 0.2151,
   "ev": 0.984,
   "payout_units": 8.2,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNFLRSHYDS-26DEC17SFLAC-SFDSAMUEL19-20",
@@ -1409,7 +1411,8 @@
     "price": 0.23,
     "model_prob": 0.38,
     "edge": 0.137,
-    "expected_end": "2026-12-18T04:15:00+00:00"
+    "expected_end": "2026-12-18T04:15:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFTOTAL-26DEC19IOWATENN-39",
@@ -1423,7 +1426,8 @@
     "edge": 0.119,
     "expected_end": "2026-12-19T20:00:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-18T08:05:12.281072+00:00"
  },
  {
   "id": "PARLAY-202612180127-1",
