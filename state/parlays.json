@@ -1288,7 +1288,8 @@
     "price": 0.43,
     "model_prob": 0.566,
     "edge": 0.119,
-    "expected_end": "2026-12-19T20:00:00+00:00"
+    "expected_end": "2026-12-19T20:00:00+00:00",
+    "result": "win"
    },
    {
     "id": "KXNFLTOTAL-26DEC19CHIBUF-54:no",
@@ -1315,8 +1316,8 @@
   "model_prob": 0.3435,
   "ev": 0.765,
   "payout_units": 4.1,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX14:no",
@@ -1340,9 +1341,11 @@
     "price": 0.5,
     "model_prob": 0.658,
     "edge": 0.141,
-    "expected_end": "2026-12-19T23:00:00+00:00"
+    "expected_end": "2026-12-19T23:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-19T23:52:14.222370+00:00"
  },
  {
   "id": "PARLAY-202612170147-2",
@@ -1397,8 +1400,8 @@
   "model_prob": 0.3435,
   "ev": 0.765,
   "payout_units": 4.1,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX14:no",
@@ -1422,9 +1425,11 @@
     "price": 0.5,
     "model_prob": 0.658,
     "edge": 0.141,
-    "expected_end": "2026-12-19T23:00:00+00:00"
+    "expected_end": "2026-12-19T23:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-19T23:52:14.352132+00:00"
  },
  {
   "id": "PARLAY-202612180127-2",
@@ -1450,7 +1455,8 @@
     "price": 0.43,
     "model_prob": 0.566,
     "edge": 0.119,
-    "expected_end": "2026-12-19T20:00:00+00:00"
+    "expected_end": "2026-12-19T20:00:00+00:00",
+    "result": "win"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST14:no",
@@ -1477,8 +1483,8 @@
   "model_prob": 0.3435,
   "ev": 0.765,
   "payout_units": 4.1,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX14:no",
@@ -1502,9 +1508,11 @@
     "price": 0.5,
     "model_prob": 0.658,
     "edge": 0.141,
-    "expected_end": "2026-12-19T23:00:00+00:00"
+    "expected_end": "2026-12-19T23:00:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-19T23:52:14.646401+00:00"
  },
  {
   "id": "PARLAY-202612190113-2",
@@ -1530,7 +1538,8 @@
     "price": 0.43,
     "model_prob": 0.566,
     "edge": 0.119,
-    "expected_end": "2026-12-19T20:00:00+00:00"
+    "expected_end": "2026-12-19T20:00:00+00:00",
+    "result": "win"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST14:no",
