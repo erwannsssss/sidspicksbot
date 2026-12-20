@@ -1608,8 +1608,8 @@
   "model_prob": 0.3534,
   "ev": 0.428,
   "payout_units": 3.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXEREDIVISIETOTAL-26DEC20CAMGRO-4",
@@ -1621,7 +1621,8 @@
     "price": 0.48,
     "model_prob": 0.596,
     "edge": 0.099,
-    "expected_end": "2026-12-20T16:30:00+00:00"
+    "expected_end": "2026-12-20T16:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC22DELMOH-DEL3:no",
@@ -1635,6 +1636,7 @@
     "edge": 0.095,
     "expected_end": "2026-12-22T21:30:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-20T17:15:10.317698+00:00"
  }
 ]
