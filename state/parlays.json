@@ -1530,5 +1530,85 @@
    }
   ],
   "graded": "2026-12-20T17:15:10.317698+00:00"
+ },
+ {
+  "id": "PARLAY-202612210114-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-21T01:14:23.033285+00:00",
+  "units": 1.0,
+  "price": 0.2522,
+  "model_prob": 0.4045,
+  "ev": 0.604,
+  "payout_units": 3.0,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
+    "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9",
+    "side": "no",
+    "market": "No: Air Force wins by over 8.5 points",
+    "matchup": "UTSA at Air Force",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.636,
+    "edge": 0.148,
+    "expected_end": "2026-12-24T01:30:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST14:no",
+    "ticker": "KXNCAAFSPREAD-26DEC21WMUTXST-TXST14",
+    "side": "no",
+    "market": "No: Texas St. wins by over 13.5 points",
+    "matchup": "Western Michigan at Texas State",
+    "sport": "Football",
+    "price": 0.5,
+    "model_prob": 0.636,
+    "edge": 0.118,
+    "expected_end": "2026-12-21T22:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612210114-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-21T01:14:23.033332+00:00",
+  "units": 1.0,
+  "price": 0.2723,
+  "model_prob": 0.373,
+  "ev": 0.37,
+  "payout_units": 2.7,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC22DELMOH-DEL3:no",
+    "ticker": "KXNCAAFSPREAD-26DEC22DELMOH-DEL3",
+    "side": "no",
+    "market": "No: Delaware wins by over 2.5 points",
+    "matchup": "Delaware at Miami (OH)",
+    "sport": "Football",
+    "price": 0.48,
+    "model_prob": 0.593,
+    "edge": 0.095,
+    "expected_end": "2026-12-22T21:30:00+00:00"
+   },
+   {
+    "id": "KXLIGAPORTUGALTOTAL-26DEC21FAMFCP-3",
+    "ticker": "KXLIGAPORTUGALTOTAL-26DEC21FAMFCP-3",
+    "side": "yes",
+    "market": "Over 2.5 goals scored",
+    "matchup": "Famalicao vs Porto",
+    "sport": "Soccer",
+    "price": 0.53,
+    "model_prob": 0.629,
+    "edge": 0.082,
+    "expected_end": "2026-12-21T23:45:00+00:00"
+   }
+  ]
  }
 ]
