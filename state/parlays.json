@@ -987,8 +987,8 @@
   "model_prob": 0.36,
   "ev": 0.556,
   "payout_units": 3.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFTOTAL-26DEC19IOWATENN-39",
@@ -1013,9 +1013,11 @@
     "price": 0.5,
     "model_prob": 0.636,
     "edge": 0.118,
-    "expected_end": "2026-12-21T22:30:00+00:00"
+    "expected_end": "2026-12-21T22:30:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-22T02:41:23.997545+00:00"
  },
  {
   "id": "PARLAY-202612190113-1",
@@ -1070,8 +1072,8 @@
   "model_prob": 0.36,
   "ev": 0.556,
   "payout_units": 3.3,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFTOTAL-26DEC19IOWATENN-39",
@@ -1096,9 +1098,11 @@
     "price": 0.5,
     "model_prob": 0.636,
     "edge": 0.118,
-    "expected_end": "2026-12-21T22:30:00+00:00"
+    "expected_end": "2026-12-21T22:30:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-22T02:41:24.040276+00:00"
  },
  {
   "id": "PARLAY-202612200449-1",
@@ -1111,8 +1115,8 @@
   "model_prob": 0.4045,
   "ev": 0.604,
   "payout_units": 3.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
@@ -1136,9 +1140,11 @@
     "price": 0.5,
     "model_prob": 0.636,
     "edge": 0.118,
-    "expected_end": "2026-12-21T22:30:00+00:00"
+    "expected_end": "2026-12-21T22:30:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-22T02:41:24.156850+00:00"
  },
  {
   "id": "PARLAY-202612200449-2",
@@ -1193,8 +1199,8 @@
   "model_prob": 0.4045,
   "ev": 0.604,
   "payout_units": 3.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
@@ -1218,9 +1224,11 @@
     "price": 0.5,
     "model_prob": 0.636,
     "edge": 0.118,
-    "expected_end": "2026-12-21T22:30:00+00:00"
+    "expected_end": "2026-12-21T22:30:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-22T02:41:24.258423+00:00"
  },
  {
   "id": "PARLAY-202612210114-2",
@@ -1258,7 +1266,88 @@
     "price": 0.53,
     "model_prob": 0.629,
     "edge": 0.082,
-    "expected_end": "2026-12-21T23:45:00+00:00"
+    "expected_end": "2026-12-21T23:45:00+00:00",
+    "result": "win"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612220241-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-22T02:41:26.358197+00:00",
+  "units": 1.0,
+  "price": 0.2862,
+  "model_prob": 0.4376,
+  "ev": 0.529,
+  "payout_units": 2.5,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
+    "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9",
+    "side": "no",
+    "market": "No: Air Force wins by over 8.5 points",
+    "matchup": "UTSA at Air Force",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.636,
+    "edge": 0.148,
+    "expected_end": "2026-12-24T01:30:00+00:00"
+   },
+   {
+    "id": "KXLIGAPORTUGALSPREAD-26DEC22BRAACV-BRA2:no",
+    "ticker": "KXLIGAPORTUGALSPREAD-26DEC22BRAACV-BRA2",
+    "side": "no",
+    "market": "No: Braga wins by more than 1.5 goals",
+    "matchup": "Braga vs Viseu",
+    "sport": "Soccer",
+    "price": 0.57,
+    "model_prob": 0.688,
+    "edge": 0.101,
+    "expected_end": "2026-12-22T21:45:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612220241-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-22T02:41:26.358241+00:00",
+  "units": 1.0,
+  "price": 0.2275,
+  "model_prob": 0.322,
+  "ev": 0.416,
+  "payout_units": 3.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC22DELMOH-DEL3:no",
+    "ticker": "KXNCAAFSPREAD-26DEC22DELMOH-DEL3",
+    "side": "no",
+    "market": "No: Delaware wins by over 2.5 points",
+    "matchup": "Delaware at Miami (OH)",
+    "sport": "Football",
+    "price": 0.48,
+    "model_prob": 0.593,
+    "edge": 0.095,
+    "expected_end": "2026-12-22T21:30:00+00:00"
+   },
+   {
+    "id": "KXNFLTOTAL-26DEC24HOUPHI-40",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-40",
+    "side": "yes",
+    "market": "Over 39.5 points",
+    "matchup": "HOU at PHI",
+    "sport": "Football",
+    "price": 0.44,
+    "model_prob": 0.543,
+    "edge": 0.086,
+    "expected_end": "2026-12-25T04:15:00+00:00"
    }
   ]
  }
