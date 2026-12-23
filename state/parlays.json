@@ -1157,8 +1157,8 @@
   "model_prob": 0.373,
   "ev": 0.37,
   "payout_units": 2.7,
-  "status": "pending",
-  "pnl": null,
+  "status": "win",
+  "pnl": 2.67,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC22DELMOH-DEL3:no",
@@ -1170,7 +1170,8 @@
     "price": 0.48,
     "model_prob": 0.593,
     "edge": 0.095,
-    "expected_end": "2026-12-22T21:30:00+00:00"
+    "expected_end": "2026-12-22T21:30:00+00:00",
+    "result": "win"
    },
    {
     "id": "KXLIGAPORTUGALTOTAL-26DEC21FAMFCP-3",
@@ -1185,7 +1186,8 @@
     "expected_end": "2026-12-21T23:45:00+00:00",
     "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-12-23T00:25:47.323739+00:00"
  },
  {
   "id": "PARLAY-202612220241-1",
@@ -1223,7 +1225,8 @@
     "price": 0.57,
     "model_prob": 0.688,
     "edge": 0.101,
-    "expected_end": "2026-12-22T21:45:00+00:00"
+    "expected_end": "2026-12-22T21:45:00+00:00",
+    "result": "win"
    }
   ]
  },
@@ -1251,7 +1254,88 @@
     "price": 0.48,
     "model_prob": 0.593,
     "edge": 0.095,
-    "expected_end": "2026-12-22T21:30:00+00:00"
+    "expected_end": "2026-12-22T21:30:00+00:00",
+    "result": "win"
+   },
+   {
+    "id": "KXNFLTOTAL-26DEC24HOUPHI-40",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-40",
+    "side": "yes",
+    "market": "Over 39.5 points",
+    "matchup": "HOU at PHI",
+    "sport": "Football",
+    "price": 0.44,
+    "model_prob": 0.543,
+    "edge": 0.086,
+    "expected_end": "2026-12-25T04:15:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612230025-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-23T00:25:47.947696+00:00",
+  "units": 1.0,
+  "price": 0.2474,
+  "model_prob": 0.3994,
+  "ev": 0.615,
+  "payout_units": 3.0,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
+    "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9",
+    "side": "no",
+    "market": "No: Air Force wins by over 8.5 points",
+    "matchup": "UTSA at Air Force",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.636,
+    "edge": 0.148,
+    "expected_end": "2026-12-24T01:30:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
+    "ticker": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
+    "side": "yes",
+    "market": "James Madison wins by over 5.5 points",
+    "matchup": "James Madison at Pittsburgh",
+    "sport": "Football",
+    "price": 0.49,
+    "model_prob": 0.628,
+    "edge": 0.12,
+    "expected_end": "2026-12-26T22:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612230025-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-23T00:25:47.947749+00:00",
+  "units": 1.0,
+  "price": 0.2229,
+  "model_prob": 0.3204,
+  "ev": 0.437,
+  "payout_units": 3.5,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLTEAMTOTAL-26DEC26CININD-CIN31:no",
+    "ticker": "KXNFLTEAMTOTAL-26DEC26CININD-CIN31",
+    "side": "no",
+    "market": "Cincinnati under 30.5 points",
+    "matchup": "CIN at IND",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.59,
+    "edge": 0.102,
+    "expected_end": "2026-12-27T00:30:00+00:00"
    },
    {
     "id": "KXNFLTOTAL-26DEC24HOUPHI-40",
