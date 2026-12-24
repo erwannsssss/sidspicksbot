@@ -1,132 +1,5 @@
 [
  {
-  "id": "PARLAY-202612070228-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-12-07T02:28:52.540651+00:00",
-  "units": 1.0,
-  "price": 0.0879,
-  "model_prob": 0.1341,
-  "ev": 0.526,
-  "payout_units": 10.4,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXLALIGAGAME-26DEC09RVCATH-RVC",
-    "ticker": "KXLALIGAGAME-26DEC09RVCATH-RVC",
-    "side": "yes",
-    "market": "Vallecano to win",
-    "matchup": "Vallecano vs Bilbao",
-    "sport": "Soccer",
-    "price": 0.21,
-    "model_prob": 0.3,
-    "edge": 0.079,
-    "expected_end": "2026-12-09T22:00:00+00:00",
-    "result": "loss"
-   },
-   {
-    "id": "KXNFLSPREAD-26DEC10MINNE-MIN3:no",
-    "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN3",
-    "side": "no",
-    "market": "No: Minnesota wins by over 2.5 points",
-    "matchup": "MIN at NE",
-    "sport": "Football",
-    "price": 0.38,
-    "model_prob": 0.447,
-    "edge": 0.05,
-    "expected_end": "2026-12-11T04:15:00+00:00"
-   }
-  ],
-  "graded": "2026-12-10T05:41:49.302035+00:00"
- },
- {
-  "id": "PARLAY-202612090150-1",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-12-09T01:50:41.575833+00:00",
-  "units": 1.0,
-  "price": 0.0969,
-  "model_prob": 0.2001,
-  "ev": 1.066,
-  "payout_units": 9.3,
-  "status": "loss",
-  "pnl": -1.0,
-  "legs": [
-   {
-    "id": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
-    "ticker": "KXNCAAFTEAMTOTAL-26DEC12NAVYARMY-NAVY28",
-    "side": "yes",
-    "market": "Navy over 27.5 points",
-    "matchup": "Navy at Army",
-    "sport": "Football",
-    "price": 0.21,
-    "model_prob": 0.358,
-    "edge": 0.137,
-    "expected_end": "2026-12-12T23:00:00+00:00"
-   },
-   {
-    "id": "KXUCLGAME-26DEC09ASKFEN-FEN",
-    "ticker": "KXUCLGAME-26DEC09ASKFEN-FEN",
-    "side": "yes",
-    "market": "Fenerbahce to win",
-    "matchup": "LASK vs Fenerbahce",
-    "sport": "Soccer",
-    "price": 0.42,
-    "model_prob": 0.559,
-    "edge": 0.122,
-    "expected_end": "2026-12-09T23:00:00+00:00",
-    "result": "loss"
-   }
-  ],
-  "graded": "2026-12-10T05:41:49.489711+00:00"
- },
- {
-  "id": "PARLAY-202612090150-2",
-  "tier": "P",
-  "sport": "Parlay",
-  "kind": "watchlist",
-  "made": "2026-12-09T01:50:41.575865+00:00",
-  "units": 1.0,
-  "price": 0.2159,
-  "model_prob": 0.301,
-  "ev": 0.394,
-  "payout_units": 3.6,
-  "status": "win",
-  "pnl": 3.63,
-  "legs": [
-   {
-    "id": "KXATPCHALLENGERMATCH-26DEC08HONJON-JON",
-    "ticker": "KXATPCHALLENGERMATCH-26DEC08HONJON-JON",
-    "side": "yes",
-    "market": "Maximus Jones to win",
-    "matchup": "",
-    "sport": "Tennis",
-    "price": 0.34,
-    "model_prob": 0.452,
-    "edge": 0.096,
-    "expected_end": "2026-12-09T06:30:00+00:00",
-    "result": "win"
-   },
-   {
-    "id": "KXUCLSPREAD-26DEC09LFCFCP-LFC2:no",
-    "ticker": "KXUCLSPREAD-26DEC09LFCFCP-LFC2",
-    "side": "no",
-    "market": "No: Liverpool wins by more than 1.5 goals",
-    "matchup": "Liverpool vs Porto",
-    "sport": "Soccer",
-    "price": 0.59,
-    "model_prob": 0.666,
-    "edge": 0.059,
-    "expected_end": "2026-12-09T23:00:00+00:00",
-    "result": "win"
-   }
-  ],
-  "graded": "2026-12-10T05:41:49.584509+00:00"
- },
- {
   "id": "PARLAY-202612100541-1",
   "tier": "P",
   "sport": "Parlay",
@@ -1157,8 +1030,8 @@
   "model_prob": 0.4376,
   "ev": 0.529,
   "payout_units": 2.5,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
@@ -1170,7 +1043,8 @@
     "price": 0.47,
     "model_prob": 0.636,
     "edge": 0.148,
-    "expected_end": "2026-12-24T01:30:00+00:00"
+    "expected_end": "2026-12-24T01:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXLIGAPORTUGALSPREAD-26DEC22BRAACV-BRA2:no",
@@ -1185,7 +1059,8 @@
     "expected_end": "2026-12-22T21:45:00+00:00",
     "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-12-24T05:57:35.967159+00:00"
  },
  {
   "id": "PARLAY-202612220241-2",
@@ -1239,8 +1114,8 @@
   "model_prob": 0.3994,
   "ev": 0.615,
   "payout_units": 3.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA9:no",
@@ -1252,7 +1127,8 @@
     "price": 0.47,
     "model_prob": 0.636,
     "edge": 0.148,
-    "expected_end": "2026-12-24T01:30:00+00:00"
+    "expected_end": "2026-12-24T01:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
@@ -1266,7 +1142,8 @@
     "edge": 0.12,
     "expected_end": "2026-12-26T22:00:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-24T05:57:36.071412+00:00"
  },
  {
   "id": "PARLAY-202612230025-2",
@@ -1305,6 +1182,86 @@
     "model_prob": 0.543,
     "edge": 0.086,
     "expected_end": "2026-12-25T04:15:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612240557-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-24T05:57:36.994740+00:00",
+  "units": 1.0,
+  "price": 0.308,
+  "model_prob": 0.4754,
+  "ev": 0.543,
+  "payout_units": 2.2,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC27TBATL-TBSTUCKER44-80:no",
+    "ticker": "KXNFLRSHYDS-26DEC27TBATL-TBSTUCKER44-80",
+    "side": "no",
+    "market": "Sean Tucker: under 80",
+    "matchup": "TB at ATL",
+    "sport": "Football",
+    "price": 0.59,
+    "model_prob": 0.757,
+    "edge": 0.15,
+    "expected_end": "2026-12-27T21:00:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
+    "ticker": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
+    "side": "yes",
+    "market": "James Madison wins by over 5.5 points",
+    "matchup": "James Madison at Pittsburgh",
+    "sport": "Football",
+    "price": 0.49,
+    "model_prob": 0.628,
+    "edge": 0.12,
+    "expected_end": "2026-12-26T22:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612240557-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-24T05:57:36.994829+00:00",
+  "units": 1.0,
+  "price": 0.2668,
+  "model_prob": 0.3723,
+  "ev": 0.395,
+  "payout_units": 2.7,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLTEAMTOTAL-26DEC26CININD-CIN31:no",
+    "ticker": "KXNFLTEAMTOTAL-26DEC26CININD-CIN31",
+    "side": "no",
+    "market": "Cincinnati under 30.5 points",
+    "matchup": "CIN at IND",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.59,
+    "edge": 0.102,
+    "expected_end": "2026-12-27T00:30:00+00:00"
+   },
+   {
+    "id": "KXNFLRECYDS-26DEC27ARINO-ARIRVIRGIL82-30",
+    "ticker": "KXNFLRECYDS-26DEC27ARINO-ARIRVIRGIL82-30",
+    "side": "yes",
+    "market": "Reggie Virgil: 30+",
+    "matchup": "ARI at NO",
+    "sport": "Football",
+    "price": 0.53,
+    "model_prob": 0.631,
+    "edge": 0.083,
+    "expected_end": "2026-12-27T21:00:00+00:00"
    }
   ]
  }
