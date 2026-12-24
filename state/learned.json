@@ -1,6 +1,5 @@
 {
  "trust": {
-  "nfl:prop_passyds": 0.25,
   "nfl:prop_recyds": 0.25,
   "nfl:prop_rshyds": 0.25,
   "nfl:prop_passtds": 0.25,
@@ -58,10 +57,10 @@
   "soccer:first_to_score": 0.25,
   "soccer:team_total": 0.25,
   "nfl:winner": 0.25,
-  "nfl:total": 0.25
+  "nfl:total": 0.25,
+  "nfl:prop_passyds": 0.25
  },
  "trust_league": {
-  "nfl:prop_passyds|NFL": 0.25,
   "nfl:prop_recyds|NFL": 0.25,
   "nfl:prop_rshyds|NFL": 0.25,
   "nfl:prop_passtds|NFL": 0.25,
@@ -129,12 +128,12 @@
   "soccer:total|Scottish Premiership": 0.37,
   "soccer:total|Greek Super League": 0.25,
   "soccer:total|Liga Portugal": 0.42,
-  "nfl:total|NFL": 0.25
+  "nfl:total|NFL": 0.25,
+  "nfl:prop_passyds|NFL": 0.25
  },
  "calib": {},
  "counts": {
-  "nfl:prop_passyds": 571,
-  "nfl:prop_recyds": 3757,
+  "nfl:prop_recyds": 3615,
   "nfl:prop_rshyds": 1624,
   "nfl:prop_passtds": 222,
   "nfl:spread_1h": 502,
@@ -191,10 +190,10 @@
   "soccer:first_to_score": 150,
   "soccer:team_total": 338,
   "nfl:winner": 28,
-  "nfl:total": 558
+  "nfl:total": 558,
+  "nfl:prop_passyds": 538
  },
  "games": {
-  "nfl:prop_passyds": 16,
   "nfl:prop_recyds": 16,
   "nfl:prop_rshyds": 16,
   "nfl:prop_passtds": 16,
@@ -252,10 +251,10 @@
   "soccer:first_to_score": 29,
   "soccer:team_total": 29,
   "nfl:winner": 14,
-  "nfl:total": 15
+  "nfl:total": 15,
+  "nfl:prop_passyds": 15
  },
  "last": {
-  "nfl:prop_passyds": "2026-12-22T01:15:00+00:00",
   "nfl:prop_recyds": "2026-12-22T01:15:00+00:00",
   "nfl:prop_rshyds": "2026-12-22T01:15:00+00:00",
   "nfl:prop_passtds": "2026-12-22T01:15:00+00:00",
@@ -313,7 +312,8 @@
   "soccer:first_to_score": "2026-12-21T20:00:00+00:00",
   "soccer:team_total": "2026-12-21T20:00:00+00:00",
   "nfl:winner": "2026-12-22T01:15:00+00:00",
-  "nfl:total": "2026-12-22T01:15:00+00:00"
+  "nfl:total": "2026-12-22T01:15:00+00:00",
+  "nfl:prop_passyds": "2026-12-22T01:15:00+00:00"
  },
- "updated": "2026-12-24T13:42:08.261327+00:00"
+ "updated": "2026-12-24T19:56:35.093708+00:00"
 }
