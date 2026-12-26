@@ -1348,5 +1348,97 @@
     "expected_end": "2026-12-27T00:30:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612260544-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-26T05:44:21.688062+00:00",
+  "units": 1.0,
+  "price": 0.1377,
+  "model_prob": 0.2776,
+  "ev": 1.016,
+  "payout_units": 6.3,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-26DEC27TBATL-TBSTUCKER44-80:no",
+    "ticker": "KXNFLRSHYDS-26DEC27TBATL-TBSTUCKER44-80",
+    "side": "no",
+    "market": "Sean Tucker: under 80",
+    "matchup": "TB at ATL",
+    "sport": "Football",
+    "price": 0.59,
+    "model_prob": 0.757,
+    "edge": 0.15,
+    "expected_end": "2026-12-27T21:00:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12:no",
+    "ticker": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12",
+    "side": "no",
+    "market": "No: South Carolina wins by over 11.5 points",
+    "matchup": "East Carolina at South Carolina",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.584,
+    "edge": 0.137,
+    "expected_end": "2026-12-29T22:00:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
+    "ticker": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU6",
+    "side": "yes",
+    "market": "James Madison wins by over 5.5 points",
+    "matchup": "James Madison at Pittsburgh",
+    "sport": "Football",
+    "price": 0.49,
+    "model_prob": 0.628,
+    "edge": 0.12,
+    "expected_end": "2026-12-26T22:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612260544-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-26T05:44:21.688160+00:00",
+  "units": 1.0,
+  "price": 0.2376,
+  "model_prob": 0.3534,
+  "ev": 0.487,
+  "payout_units": 3.2,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+    "ticker": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+    "side": "yes",
+    "market": "Army to win",
+    "matchup": "Army at Virginia Tech",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.599,
+    "edge": 0.112,
+    "expected_end": "2026-12-28T22:00:00+00:00"
+   },
+   {
+    "id": "KXNFLTEAMTOTAL-26DEC26CININD-CIN31:no",
+    "ticker": "KXNFLTEAMTOTAL-26DEC26CININD-CIN31",
+    "side": "no",
+    "market": "Cincinnati under 30.5 points",
+    "matchup": "CIN at IND",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.59,
+    "edge": 0.102,
+    "expected_end": "2026-12-27T00:30:00+00:00"
+   }
+  ]
  }
 ]
