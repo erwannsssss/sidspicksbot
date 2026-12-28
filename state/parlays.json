@@ -1420,5 +1420,97 @@
     "expected_end": "2026-12-30T01:30:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612280250-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-28T02:50:23.428124+00:00",
+  "units": 1.0,
+  "price": 0.1622,
+  "model_prob": 0.2996,
+  "ev": 0.847,
+  "payout_units": 5.2,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7:no",
+    "ticker": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7",
+    "side": "no",
+    "market": "No: Auburn wins by over 6.5 points",
+    "matchup": "Louisville at Auburn",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.591,
+    "edge": 0.144,
+    "expected_end": "2026-12-30T19:30:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12:no",
+    "ticker": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12",
+    "side": "no",
+    "market": "No: South Carolina wins by over 11.5 points",
+    "matchup": "East Carolina at South Carolina",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.584,
+    "edge": 0.137,
+    "expected_end": "2026-12-29T22:00:00+00:00"
+   },
+   {
+    "id": "KXEPLSPREAD-26DEC30AVLLFC-LFC2:no",
+    "ticker": "KXEPLSPREAD-26DEC30AVLLFC-LFC2",
+    "side": "no",
+    "market": "No: Liverpool wins by more than 1.5 goals",
+    "matchup": "Aston Villa vs Liverpool",
+    "sport": "Soccer",
+    "price": 0.8,
+    "model_prob": 0.868,
+    "edge": 0.057,
+    "expected_end": "2026-12-30T23:15:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612280250-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-28T02:50:23.428164+00:00",
+  "units": 1.0,
+  "price": 0.2081,
+  "model_prob": 0.3223,
+  "ev": 0.549,
+  "payout_units": 3.8,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+    "ticker": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+    "side": "yes",
+    "market": "Army to win",
+    "matchup": "Army at Virginia Tech",
+    "sport": "Football",
+    "price": 0.47,
+    "model_prob": 0.599,
+    "edge": 0.112,
+    "expected_end": "2026-12-28T22:00:00+00:00"
+   },
+   {
+    "id": "KXNCAAFTOTAL-26DEC31USCMISS-62:no",
+    "ticker": "KXNCAAFTOTAL-26DEC31USCMISS-62",
+    "side": "no",
+    "market": "Under 61.5 points",
+    "matchup": "USC at Ole Miss",
+    "sport": "Football",
+    "price": 0.41,
+    "model_prob": 0.538,
+    "edge": 0.111,
+    "expected_end": "2026-12-31T23:45:00+00:00"
+   }
+  ]
  }
 ]
