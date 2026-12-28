@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T11:16:19.444853+00:00",
- "status_note": "Last run found 0 new pick(s) and graded 1.",
+ "updated": "2026-12-28T22:23:21.525535+00:00",
+ "status_note": "Last run found 4 new pick(s) and graded 2.",
  "bankroll": 79.8,
  "protection": {
   "bankroll": 79.8,
@@ -10920,7 +10920,8 @@
       "price": 0.47,
       "model_prob": 0.599,
       "edge": 0.112,
-      "expected_end": "2026-12-28T22:00:00+00:00"
+      "expected_end": "2026-12-28T22:00:00+00:00",
+      "result": "win"
      },
      {
       "id": "KXNCAAFTOTAL-26DEC29OKSTCLEM-52",
@@ -11012,7 +11013,8 @@
       "price": 0.47,
       "model_prob": 0.599,
       "edge": 0.112,
-      "expected_end": "2026-12-28T22:00:00+00:00"
+      "expected_end": "2026-12-28T22:00:00+00:00",
+      "result": "win"
      },
      {
       "id": "KXNCAAFTOTAL-26DEC31USCMISS-62:no",
@@ -12198,228 +12200,15 @@
      }
     ],
     "graded": "2026-12-15T15:24:35.872568+00:00"
-   },
-   {
-    "id": "PARLAY-202612130937-2",
-    "tier": "P",
-    "sport": "Parlay",
-    "kind": "watchlist",
-    "made": "2026-12-13T09:37:19.272206+00:00",
-    "units": 1.0,
-    "price": 0.2418,
-    "model_prob": 0.3489,
-    "ev": 0.443,
-    "payout_units": 3.1,
-    "status": "loss",
-    "pnl": -1.0,
-    "legs": [
-     {
-      "id": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
-      "ticker": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
-      "side": "yes",
-      "market": "Cleveland over 20.5 points",
-      "matchup": "ATL at CLE",
-      "sport": "Football",
-      "price": 0.45,
-      "model_prob": 0.572,
-      "edge": 0.104,
-      "expected_end": "2026-12-13T21:00:00+00:00",
-      "result": "win"
-     },
-     {
-      "id": "KXNFLRECYDS-26DEC13DENNYJ-NYJGWILSON5-50",
-      "ticker": "KXNFLRECYDS-26DEC13DENNYJ-NYJGWILSON5-50",
-      "side": "yes",
-      "market": "Garrett Wilson: 50+",
-      "matchup": "DEN at NYJ",
-      "sport": "Football",
-      "price": 0.5,
-      "model_prob": 0.61,
-      "edge": 0.092,
-      "expected_end": "2026-12-13T21:00:00+00:00",
-      "result": "loss"
-     }
-    ],
-    "graded": "2026-12-14T03:45:46.895987+00:00"
-   },
-   {
-    "id": "PARLAY-202612130937-1",
-    "tier": "P",
-    "sport": "Parlay",
-    "kind": "watchlist",
-    "made": "2026-12-13T09:37:19.272171+00:00",
-    "units": 1.0,
-    "price": 0.1114,
-    "model_prob": 0.2176,
-    "ev": 0.953,
-    "payout_units": 8.0,
-    "status": "loss",
-    "pnl": -1.0,
-    "legs": [
-     {
-      "id": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
-      "ticker": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
-      "side": "yes",
-      "market": "Buffalo to win",
-      "matchup": "Buffalo at North Texas",
-      "sport": "Football",
-      "price": 0.2,
-      "model_prob": 0.34,
-      "edge": 0.129,
-      "expected_end": "2026-12-16T05:00:00+00:00"
-     },
-     {
-      "id": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "side": "yes",
-      "market": "Emmett Johnson: 10+",
-      "matchup": "KC at CIN",
-      "sport": "Football",
-      "price": 0.51,
-      "model_prob": 0.64,
-      "edge": 0.112,
-      "expected_end": "2026-12-14T00:25:00+00:00",
-      "result": "loss"
-     }
-    ],
-    "graded": "2026-12-14T03:45:46.802818+00:00"
-   },
-   {
-    "id": "PARLAY-202612120547-2",
-    "tier": "P",
-    "sport": "Parlay",
-    "kind": "watchlist",
-    "made": "2026-12-12T05:47:39.772130+00:00",
-    "units": 1.0,
-    "price": 0.1114,
-    "model_prob": 0.2176,
-    "ev": 0.953,
-    "payout_units": 8.0,
-    "status": "loss",
-    "pnl": -1.0,
-    "legs": [
-     {
-      "id": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
-      "ticker": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
-      "side": "yes",
-      "market": "Buffalo to win",
-      "matchup": "Buffalo at North Texas",
-      "sport": "Football",
-      "price": 0.2,
-      "model_prob": 0.34,
-      "edge": 0.129,
-      "expected_end": "2026-12-16T05:00:00+00:00"
-     },
-     {
-      "id": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "side": "yes",
-      "market": "Emmett Johnson: 10+",
-      "matchup": "KC at CIN",
-      "sport": "Football",
-      "price": 0.51,
-      "model_prob": 0.64,
-      "edge": 0.112,
-      "expected_end": "2026-12-14T00:25:00+00:00",
-      "result": "loss"
-     }
-    ],
-    "graded": "2026-12-14T03:45:46.768686+00:00"
-   },
-   {
-    "id": "PARLAY-202612111203-2",
-    "tier": "P",
-    "sport": "Parlay",
-    "kind": "watchlist",
-    "made": "2026-12-11T12:03:17.583588+00:00",
-    "units": 1.0,
-    "price": 0.2465,
-    "model_prob": 0.3661,
-    "ev": 0.485,
-    "payout_units": 3.1,
-    "status": "loss",
-    "pnl": -1.0,
-    "legs": [
-     {
-      "id": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "side": "yes",
-      "market": "Emmett Johnson: 10+",
-      "matchup": "KC at CIN",
-      "sport": "Football",
-      "price": 0.51,
-      "model_prob": 0.64,
-      "edge": 0.112,
-      "expected_end": "2026-12-14T00:25:00+00:00",
-      "result": "loss"
-     },
-     {
-      "id": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
-      "ticker": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
-      "side": "yes",
-      "market": "Cleveland over 20.5 points",
-      "matchup": "ATL at CLE",
-      "sport": "Football",
-      "price": 0.45,
-      "model_prob": 0.572,
-      "edge": 0.104,
-      "expected_end": "2026-12-13T21:00:00+00:00",
-      "result": "win"
-     }
-    ],
-    "graded": "2026-12-14T03:45:46.680053+00:00"
-   },
-   {
-    "id": "PARLAY-202612100541-2",
-    "tier": "P",
-    "sport": "Parlay",
-    "kind": "watchlist",
-    "made": "2026-12-10T05:41:51.474019+00:00",
-    "units": 1.0,
-    "price": 0.2465,
-    "model_prob": 0.3661,
-    "ev": 0.485,
-    "payout_units": 3.1,
-    "status": "loss",
-    "pnl": -1.0,
-    "legs": [
-     {
-      "id": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCEJOHNSON10-10",
-      "side": "yes",
-      "market": "Emmett Johnson: 10+",
-      "matchup": "KC at CIN",
-      "sport": "Football",
-      "price": 0.51,
-      "model_prob": 0.64,
-      "edge": 0.112,
-      "expected_end": "2026-12-14T00:25:00+00:00",
-      "result": "loss"
-     },
-     {
-      "id": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
-      "ticker": "KXNFLTEAMTOTAL-26DEC13ATLCLE-CLE21",
-      "side": "yes",
-      "market": "Cleveland over 20.5 points",
-      "matchup": "ATL at CLE",
-      "sport": "Football",
-      "price": 0.45,
-      "model_prob": 0.572,
-      "edge": 0.104,
-      "expected_end": "2026-12-13T21:00:00+00:00",
-      "result": "win"
-     }
-    ],
-    "graded": "2026-12-14T03:45:46.642227+00:00"
    }
   ],
   "summary": {
-   "picks": 32,
+   "picks": 27,
    "wins": 1,
-   "losses": 31,
-   "units": -28.33,
-   "staked": 32.0,
-   "roi": -0.885,
+   "losses": 26,
+   "units": -23.33,
+   "staked": 27.0,
+   "roi": -0.864,
    "beat_price": null,
    "clv": null,
    "clv_picks": 0
@@ -12427,93 +12216,93 @@
  },
  "learning": {
   "groups": {
+   "soccer:total": {
+    "finished": 611,
+    "games": 56,
+    "trust": 0.41,
+    "confidence_fix": false,
+    "last": "2026-12-28T18:45:00+00:00"
+   },
    "soccer:winner": {
-    "finished": 186,
-    "games": 62,
+    "finished": 165,
+    "games": 55,
     "trust": 0.26,
+    "confidence_fix": false,
+    "last": "2026-12-28T18:45:00+00:00"
+   },
+   "soccer:btts": {
+    "finished": 110,
+    "games": 55,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2026-12-28T18:45:00+00:00"
+   },
+   "soccer:spread": {
+    "finished": 342,
+    "games": 55,
+    "trust": 0.3,
+    "confidence_fix": false,
+    "last": "2026-12-28T18:45:00+00:00"
+   },
+   "soccer:first_to_score": {
+    "finished": 88,
+    "games": 16,
+    "trust": 0.25,
     "confidence_fix": false,
     "last": "2026-12-27T19:00:00+00:00"
    },
    "soccer:btts_1h": {
-    "finished": 90,
-    "games": 45,
+    "finished": 84,
+    "games": 42,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
+    "last": "2026-12-28T18:45:00+00:00"
    },
    "soccer:spread_1h": {
-    "finished": 130,
-    "games": 45,
+    "finished": 120,
+    "games": 42,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
+    "last": "2026-12-28T18:45:00+00:00"
    },
    "soccer:total_1h": {
-    "finished": 308,
-    "games": 45,
-    "trust": 0.27,
+    "finished": 284,
+    "games": 42,
+    "trust": 0.29,
     "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
-   },
-   "soccer:btts": {
-    "finished": 126,
-    "games": 63,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
-   },
-   "soccer:spread": {
-    "finished": 390,
-    "games": 63,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
-   },
-   "soccer:total": {
-    "finished": 690,
-    "games": 63,
-    "trust": 0.31,
-    "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
+    "last": "2026-12-28T18:45:00+00:00"
    },
    "soccer:btts_2h": {
-    "finished": 36,
-    "games": 18,
+    "finished": 32,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
     "last": "2026-12-27T19:00:00+00:00"
    },
    "soccer:spread_2h": {
-    "finished": 70,
-    "games": 18,
+    "finished": 62,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
     "last": "2026-12-27T19:00:00+00:00"
    },
    "soccer:total_2h": {
-    "finished": 108,
-    "games": 18,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2026-12-27T19:00:00+00:00"
-   },
-   "soccer:first_to_score": {
-    "finished": 98,
-    "games": 18,
+    "finished": 96,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
     "last": "2026-12-27T19:00:00+00:00"
    },
    "soccer:correct_score": {
-    "finished": 377,
-    "games": 18,
+    "finished": 345,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
     "last": "2026-12-27T19:00:00+00:00"
    },
    "soccer:team_total": {
-    "finished": 216,
-    "games": 18,
+    "finished": 192,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
     "last": "2026-12-27T19:00:00+00:00"
@@ -12701,157 +12490,157 @@
     "last": "2026-12-28T01:20:00+00:00"
    },
    "cfb:winner": {
-    "finished": 30,
-    "games": 15,
+    "finished": 32,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:spread_1h": {
-    "finished": 619,
-    "games": 15,
+    "finished": 659,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:total_1h": {
-    "finished": 363,
-    "games": 15,
+    "finished": 387,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:spread": {
-    "finished": 894,
-    "games": 15,
+    "finished": 952,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:total": {
-    "finished": 570,
-    "games": 15,
+    "finished": 608,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:team_total": {
-    "finished": 664,
-    "games": 15,
+    "finished": 706,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:period_winner_1q": {
-    "finished": 60,
-    "games": 15,
+    "finished": 64,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:spread_1q": {
-    "finished": 294,
-    "games": 15,
+    "finished": 314,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:total_1q": {
-    "finished": 295,
-    "games": 15,
+    "finished": 313,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:period_winner_2h": {
-    "finished": 60,
-    "games": 15,
+    "finished": 64,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:period_winner_2q": {
-    "finished": 60,
-    "games": 15,
+    "finished": 64,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:spread_2q": {
-    "finished": 306,
-    "games": 15,
+    "finished": 326,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:total_2q": {
-    "finished": 325,
-    "games": 15,
+    "finished": 347,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:period_winner_3q": {
-    "finished": 60,
-    "games": 15,
+    "finished": 64,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:spread_3q": {
-    "finished": 299,
-    "games": 15,
+    "finished": 319,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:total_3q": {
-    "finished": 296,
-    "games": 15,
+    "finished": 314,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:period_winner_4q": {
-    "finished": 60,
-    "games": 15,
+    "finished": 64,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:spread_4q": {
-    "finished": 312,
-    "games": 15,
+    "finished": 332,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    },
    "cfb:total_4q": {
-    "finished": 328,
-    "games": 15,
+    "finished": 350,
+    "games": 16,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-27T00:30:00+00:00"
+    "last": "2026-12-28T19:00:00+00:00"
    }
   },
   "price_trend": {
    "flat": {
-    "markets": 26730,
+    "markets": 26549,
     "hit_vs_price": -0.0
    },
-   "rising": {
-    "markets": 3583,
-    "hit_vs_price": 0.056
-   },
    "falling": {
-    "markets": 3541,
-    "hit_vs_price": -0.053
+    "markets": 3682,
+    "hit_vs_price": -0.055
+   },
+   "rising": {
+    "markets": 3723,
+    "hit_vs_price": 0.057
    }
   }
  },
  "worker_url": "https://picks-helper.erwannsdkmarketing.workers.dev",
  "tracker": {
-  "tracked": 184975,
+  "tracked": 185030,
   "series": 4495,
   "movers": []
  },
@@ -12957,30 +12746,30 @@
    "holdout": {
     "matches": 683,
     "rating_log_loss": 0.614,
-    "model_log_loss": 0.6088,
+    "model_log_loss": 0.6076,
     "rating_accuracy": 0.656,
-    "model_accuracy": 0.654
+    "model_accuracy": 0.657
    },
    "using": "full",
    "market": {
     "market_log_loss": 0.593,
-    "model_log_loss": 0.6088,
+    "model_log_loss": 0.6076,
     "best_weight": 0.0,
     "backtest_weight": 0.25,
     "matches": 683
    },
    "backtest": {
-    "bets": 15,
+    "bets": 14,
     "wins": 3,
-    "units": -14.2,
-    "roi": -0.545
+    "units": -12.2,
+    "roi": -0.507
    },
    "weights": {
-    "home_field": 0.245,
+    "home_field": 0.247,
     "rating": 1.575,
-    "rest": 0.267,
-    "point_diff_form": 0.207,
-    "qb_change": 0.268,
+    "rest": 0.262,
+    "point_diff_form": 0.199,
+    "qb_change": 0.301,
     "epa": 0.174
    },
    "matches": 4602,
@@ -13066,15 +12855,15 @@
    "clv_picks": 14
   },
   "watch": {
-   "picks": 1730,
-   "wins": 734,
+   "picks": 1732,
+   "wins": 736,
    "losses": 996,
-   "units": -53.61,
-   "staked": 865.0,
-   "roi": -0.062,
+   "units": -52.68,
+   "staked": 866.0,
+   "roi": -0.061,
    "beat_price": 0.311,
-   "clv": -0.0049,
-   "clv_picks": 1440
+   "clv": -0.0048,
+   "clv_picks": 1442
   }
  },
  "by_expert_lean": {
@@ -13136,58 +12925,18 @@
    "clv_picks": 13
   },
   "W": {
-   "picks": 1730,
-   "wins": 734,
+   "picks": 1732,
+   "wins": 736,
    "losses": 996,
-   "units": -53.61,
-   "staked": 865.0,
-   "roi": -0.062,
+   "units": -52.68,
+   "staked": 866.0,
+   "roi": -0.061,
    "beat_price": 0.311,
-   "clv": -0.0049,
-   "clv_picks": 1440
+   "clv": -0.0048,
+   "clv_picks": 1442
   }
  },
  "watch_open": [
-  {
-   "id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
-   "ticker": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
-   "side": "yes",
-   "event": "KXNCAAFGAME-26DEC28ARMYVT",
-   "game": "26DEC28ARMYVT",
-   "sport": "Football",
-   "model_key": "cfb",
-   "mtype": "winner",
-   "line": null,
-   "tour": "College Football",
-   "tournament": "Army at Virginia Tech",
-   "matchup": "Army at Virginia Tech",
-   "surface": "",
-   "pick": "Army to win",
-   "opponent": "",
-   "market": "Army to win",
-   "price": 0.47,
-   "model_prob": 0.599,
-   "raw_prob": 0.733,
-   "edge": 0.112,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-24T19:56:36.402310+00:00",
-   "expected_end": "2026-12-28T22:00:00+00:00",
-   "start_est": "2026-12-28T19:00:00+00:00",
-   "status": "pending",
-   "latest_price": 0.625,
-   "close_price": 0.625,
-   "pnl": null,
-   "why": "Ratings 1591 vs 1477, neutral site. Point differential last 5: -13 vs -69. Days of rest 15 vs 29. Model gives Army 73%. Blended with the market that's 53% vs a 47% price. Sharp sportsbook price (Pinnacle) says 46%.",
-   "trend": 0.0,
-   "new_market": true,
-   "trust": 0.25,
-   "sharp_prob": 0.4604,
-   "sharp_source": "Pinnacle",
-   "research": "",
-   "sources": [],
-   "expert_lean": "none"
-  },
   {
    "id": "KXNCAAFTOTAL-26DEC28DUKEARIZ-52",
    "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-52",
@@ -13254,8 +13003,8 @@
    "expected_end": "2026-12-29T04:15:00+00:00",
    "start_est": "2026-12-29T01:15:00+00:00",
    "status": "pending",
-   "latest_price": 0.515,
-   "close_price": 0.515,
+   "latest_price": 0.505,
+   "close_price": 0.505,
    "pnl": null,
    "why": "Projected score margin +8.6 (home) and total 46.1. Model gives \"Under 50.5 points\" 63%. Blended with the market that's 54% vs a 51% price.",
    "trend": 0.0,
@@ -13293,8 +13042,8 @@
    "expected_end": "2026-12-29T22:00:00+00:00",
    "start_est": "2026-12-29T19:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.445,
-   "close_price": 0.445,
+   "latest_price": 0.455,
+   "close_price": 0.455,
    "pnl": null,
    "why": "Projected score margin +1.1 (home) and total 48.9. Model gives \"No: South Carolina wins by over 11.5 points\" 74%. Blended with the market that's 50% vs a 43% price.",
    "trend": 0.0,
@@ -13332,8 +13081,8 @@
    "expected_end": "2026-12-30T01:30:00+00:00",
    "start_est": "2026-12-29T22:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.465,
-   "close_price": 0.465,
+   "latest_price": 0.475,
+   "close_price": 0.475,
    "pnl": null,
    "why": "Projected score margin +2.8 (home) and total 58.8. Model gives \"Over 51.5 points\" 67%. Blended with the market that's 62% vs a 50% price. Sharp sportsbook price (Pinnacle) says 49%.",
    "trend": 0.0,
@@ -13372,8 +13121,8 @@
    "expected_end": "2026-12-30T05:00:00+00:00",
    "start_est": "2026-12-30T02:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.515,
-   "close_price": 0.515,
+   "latest_price": 0.505,
+   "close_price": 0.505,
    "pnl": null,
    "why": "Projected score margin +8.2 (home) and total 53.1. Model gives \"Oregon wins by over 3.5 points\" 62%. Blended with the market that's 51% vs a 48% price.",
    "trend": 0.0,
@@ -13411,8 +13160,8 @@
    "expected_end": "2026-12-30T19:30:00+00:00",
    "start_est": "2026-12-30T16:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.415,
-   "close_price": 0.415,
+   "latest_price": 0.365,
+   "close_price": 0.365,
    "pnl": null,
    "why": "Projected score margin -4.9 (home) and total 55.5. Model gives \"No: Auburn wins by over 6.5 points\" 76%. Blended with the market that's 51% vs a 43% price.",
    "trend": 0.0,
@@ -13450,8 +13199,8 @@
    "expected_end": "2026-12-30T23:00:00+00:00",
    "start_est": "2026-12-30T20:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.475,
-   "close_price": 0.475,
+   "latest_price": 0.455,
+   "close_price": 0.455,
    "pnl": null,
    "why": "Projected score margin -4.6 (home) and total 51.6. Model gives \"No: Kentucky wins by over 3.5 points\" 69%. Blended with the market that's 55% vs a 51% price.",
    "trend": 0.0,
@@ -13489,8 +13238,8 @@
    "expected_end": "2026-12-29T22:30:00+00:00",
    "start_est": "2026-12-29T19:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.745,
-   "close_price": 0.745,
+   "latest_price": 0.735,
+   "close_price": 0.735,
    "pnl": null,
    "why": "Expected goals 0.91 vs 1.16 (2.07 total). Model gives \"No: Leeds United wins by more than 1.5 goals\" 82%. Blended with the market that's 75% vs a 73% price.",
    "trend": 0.0,
@@ -13568,8 +13317,8 @@
    "expected_end": "2026-12-29T23:00:00+00:00",
    "start_est": "2026-12-29T19:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.295,
-   "close_price": 0.295,
+   "latest_price": 0.31,
+   "close_price": 0.31,
    "pnl": null,
    "why": "Expected goals 2.68 vs 1.53 (4.20 total). Model gives \"Birmingham wins by more than 1.5 goals\" 42%. Blended with the market that's 34% vs a 30% price.",
    "trend": 0.0,
@@ -13607,8 +13356,8 @@
    "expected_end": "2026-12-31T22:00:00+00:00",
    "start_est": "2026-12-31T19:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.3,
-   "close_price": 0.3,
+   "latest_price": 0.27,
+   "close_price": 0.27,
    "pnl": null,
    "why": "Ratings 1632 vs 1641, neutral site. Point differential last 5: -44 vs -25. Days of rest 32 vs 25. Model gives SMU 47%. Blended with the market that's 35% vs a 31% price. Sharp sportsbook price (Pinnacle) says 32%.",
    "trend": 0.0,
@@ -13647,8 +13396,8 @@
    "expected_end": "2026-12-31T23:45:00+00:00",
    "start_est": "2026-12-31T20:45:00+00:00",
    "status": "pending",
-   "latest_price": 0.405,
-   "close_price": 0.405,
+   "latest_price": 0.355,
+   "close_price": 0.355,
    "pnl": null,
    "why": "Projected score margin -2.2 (home) and total 54.0. Model gives \"Under 61.5 points\" 67%. Blended with the market that's 51% vs a 41% price.",
    "trend": 0.0,
@@ -13764,52 +13513,13 @@
    "expected_end": "2026-12-29T23:15:00+00:00",
    "start_est": "2026-12-29T19:45:00+00:00",
    "status": "pending",
-   "latest_price": 0.83,
-   "close_price": 0.83,
+   "latest_price": 0.825,
+   "close_price": 0.825,
    "pnl": null,
    "why": "Expected goals 1.16 vs 1.85 (3.01 total). Model gives \"No: Manchester City wins by more than 2.5 goals\" 86%. Blended with the market that's 87% vs a 84% price.",
    "trend": 0.0,
    "new_market": false,
    "trust": 0.3,
-   "sharp_prob": null,
-   "research": "",
-   "sources": [],
-   "expert_lean": "none"
-  },
-  {
-   "id": "KXLIGAPORTUGALTOTAL-26DEC28GILARO-3:no",
-   "ticker": "KXLIGAPORTUGALTOTAL-26DEC28GILARO-3",
-   "side": "no",
-   "event": "KXLIGAPORTUGALTOTAL-26DEC28GILARO",
-   "game": "26DEC28GILARO",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "total",
-   "line": 2.5,
-   "tour": "Liga Portugal",
-   "tournament": "Vicente Barcelos vs Arouca",
-   "matchup": "Vicente Barcelos vs Arouca",
-   "surface": "",
-   "pick": "Under 2.5 goals scored",
-   "opponent": "",
-   "market": "Under 2.5 goals scored",
-   "price": 0.56,
-   "model_prob": 0.627,
-   "raw_prob": 0.698,
-   "edge": 0.049,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-28T02:47:35.636520+00:00",
-   "expected_end": "2026-12-28T21:45:00+00:00",
-   "start_est": "2026-12-28T18:45:00+00:00",
-   "status": "pending",
-   "latest_price": 0.545,
-   "close_price": 0.545,
-   "pnl": null,
-   "why": "Expected goals 1.05 vs 0.87 (1.92 total). Model gives \"Under 2.5 goals scored\" 70%. Blended with the market that's 62% vs a 56% price.",
-   "trend": 0.0,
-   "new_market": false,
-   "trust": 0.45,
    "sharp_prob": null,
    "research": "",
    "sources": [],
@@ -13842,8 +13552,8 @@
    "expected_end": "2026-12-30T22:30:00+00:00",
    "start_est": "2026-12-30T19:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.305,
-   "close_price": 0.305,
+   "latest_price": 0.315,
+   "close_price": 0.315,
    "pnl": null,
    "why": "Expected goals 1.03 vs 2.27 (3.31 total). Model gives \"Brentford wins by more than 1.5 goals\" 42%. Blended with the market that's 34% vs a 31% price.",
    "trend": 0.0,
@@ -13892,9 +13602,248 @@
    "research": "",
    "sources": [],
    "expert_lean": "none"
+  },
+  {
+   "id": "KXNCAAFTEAMTOTAL-27JAN01IOWAND-IOWA20",
+   "ticker": "KXNCAAFTEAMTOTAL-27JAN01IOWAND-IOWA20",
+   "side": "yes",
+   "event": "KXNCAAFTEAMTOTAL-27JAN01IOWAND",
+   "game": "27JAN01IOWAND",
+   "sport": "Football",
+   "model_key": "cfb",
+   "mtype": "team_total",
+   "line": 19.5,
+   "tour": "College Football",
+   "tournament": "Iowa at Notre Dame",
+   "matchup": "Iowa at Notre Dame",
+   "surface": "",
+   "pick": "Iowa over 19.5 points",
+   "opponent": "",
+   "market": "Iowa over 19.5 points",
+   "price": 0.38,
+   "model_prob": 0.485,
+   "raw_prob": 0.6,
+   "edge": 0.088,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-28T22:20:18.834203+00:00",
+   "expected_end": "2027-01-01T20:00:00+00:00",
+   "start_est": "2027-01-01T17:00:00+00:00",
+   "status": "pending",
+   "latest_price": 0.38,
+   "close_price": null,
+   "pnl": null,
+   "why": "Projected score margin +4.9 (home) and total 50.1. Model gives \"Iowa over 19.5 points\" 60%. Blended with the market that's 43% vs a 38% price.",
+   "trend": 0.0,
+   "new_market": true,
+   "trust": 0.25,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none"
+  },
+  {
+   "id": "KXNCAAFTOTAL-26DEC31BAYMIZZ-43",
+   "ticker": "KXNCAAFTOTAL-26DEC31BAYMIZZ-43",
+   "side": "yes",
+   "event": "KXNCAAFTOTAL-26DEC31BAYMIZZ",
+   "game": "26DEC31BAYMIZZ",
+   "sport": "Football",
+   "model_key": "cfb",
+   "mtype": "total",
+   "line": 42.5,
+   "tour": "College Football",
+   "tournament": "Baylor at Missouri",
+   "matchup": "Baylor at Missouri",
+   "surface": "",
+   "pick": "Over 42.5 points",
+   "opponent": "",
+   "market": "Over 42.5 points",
+   "price": 0.5,
+   "model_prob": 0.599,
+   "raw_prob": 0.708,
+   "edge": 0.082,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-28T22:20:18.834203+00:00",
+   "expected_end": "2027-01-01T03:30:00+00:00",
+   "start_est": "2027-01-01T00:30:00+00:00",
+   "status": "pending",
+   "latest_price": 0.5,
+   "close_price": null,
+   "pnl": null,
+   "why": "Projected score margin +3.2 (home) and total 51.8. Model gives \"Over 42.5 points\" 71%. Blended with the market that's 59% vs a 50% price. Sharp sportsbook price (Pinnacle) says 50%.",
+   "trend": 0.0,
+   "new_market": false,
+   "trust": 0.48,
+   "sharp_prob": 0.4961,
+   "sharp_source": "Pinnacle",
+   "research": "",
+   "sources": [],
+   "expert_lean": "none"
+  },
+  {
+   "id": "KXNCAAF1HSPREAD-27JAN01BYUUGA-UGA10:no",
+   "ticker": "KXNCAAF1HSPREAD-27JAN01BYUUGA-UGA10",
+   "side": "no",
+   "event": "KXNCAAF1HSPREAD-27JAN01BYUUGA",
+   "game": "27JAN01BYUUGA",
+   "sport": "Football",
+   "model_key": "cfb",
+   "mtype": "spread_1h",
+   "line": 9.5,
+   "tour": "College Football",
+   "tournament": "BYU at Georgia",
+   "matchup": "BYU at Georgia",
+   "surface": "",
+   "pick": "No: Georgia wins by over 9.5 points",
+   "opponent": "",
+   "market": "No: Georgia wins by over 9.5 points",
+   "price": 0.45,
+   "model_prob": 0.535,
+   "raw_prob": 0.625,
+   "edge": 0.068,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-28T22:20:18.834203+00:00",
+   "expected_end": "2027-01-02T00:00:00+00:00",
+   "start_est": "2027-01-01T21:00:00+00:00",
+   "status": "pending",
+   "latest_price": 0.45,
+   "close_price": null,
+   "pnl": null,
+   "why": "Projected score margin +6.0 (home) and total 26.3. Model gives \"No: Georgia wins by over 9.5 points\" 62%. Blended with the market that's 49% vs a 45% price.",
+   "trend": 0.0,
+   "new_market": true,
+   "trust": 0.25,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none"
+  },
+  {
+   "id": "KXEFLCHAMPIONSHIPGAME-26DEC29BRCSTK-STK",
+   "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC29BRCSTK-STK",
+   "side": "yes",
+   "event": "KXEFLCHAMPIONSHIPGAME-26DEC29BRCSTK",
+   "game": "26DEC29BRCSTK",
+   "sport": "Soccer",
+   "model_key": "soccer",
+   "mtype": "winner",
+   "line": null,
+   "tour": "EFL Championship",
+   "tournament": "Bristol City vs Stoke",
+   "matchup": "Bristol City vs Stoke",
+   "surface": "",
+   "pick": "Stoke to win",
+   "opponent": "",
+   "market": "Stoke to win",
+   "price": 0.42,
+   "model_prob": 0.453,
+   "raw_prob": 0.488,
+   "edge": 0.016,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-28T22:20:18.834203+00:00",
+   "expected_end": "2026-12-29T22:45:00+00:00",
+   "start_est": "2026-12-29T19:15:00+00:00",
+   "status": "pending",
+   "latest_price": 0.42,
+   "close_price": null,
+   "pnl": null,
+   "why": "Ratings 1329 (Bristol City, home) vs 1474 (Stoke). Share of chances lately (xG or shots on target) 37% vs 51%. Goal difference last 6: -11 vs +0. Last played Dec 19 vs Dec 19. Model gives the away 49%. Blended with the market that's 44% vs a 42% price. Sharp sportsbook price (Pinnacle) says 42%.",
+   "trend": -0.006,
+   "new_market": false,
+   "trust": 0.26,
+   "sharp_prob": 0.4212,
+   "sharp_source": "Pinnacle",
+   "research": "",
+   "sources": [],
+   "expert_lean": "none"
   }
  ],
  "watch_history": [
+  {
+   "id": "KXLIGAPORTUGALTOTAL-26DEC28GILARO-3:no",
+   "ticker": "KXLIGAPORTUGALTOTAL-26DEC28GILARO-3",
+   "side": "no",
+   "event": "KXLIGAPORTUGALTOTAL-26DEC28GILARO",
+   "game": "26DEC28GILARO",
+   "sport": "Soccer",
+   "model_key": "soccer",
+   "mtype": "total",
+   "line": 2.5,
+   "tour": "Liga Portugal",
+   "tournament": "Vicente Barcelos vs Arouca",
+   "matchup": "Vicente Barcelos vs Arouca",
+   "surface": "",
+   "pick": "Under 2.5 goals scored",
+   "opponent": "",
+   "market": "Under 2.5 goals scored",
+   "price": 0.56,
+   "model_prob": 0.627,
+   "raw_prob": 0.698,
+   "edge": 0.049,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-28T02:47:35.636520+00:00",
+   "expected_end": "2026-12-28T21:45:00+00:00",
+   "start_est": "2026-12-28T18:45:00+00:00",
+   "status": "win",
+   "latest_price": 0.545,
+   "close_price": 0.545,
+   "pnl": 0.38,
+   "why": "Expected goals 1.05 vs 0.87 (1.92 total). Model gives \"Under 2.5 goals scored\" 70%. Blended with the market that's 62% vs a 56% price.",
+   "trend": 0.0,
+   "new_market": false,
+   "trust": 0.45,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none",
+   "graded": "2026-12-28T22:20:16.881561+00:00"
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+   "ticker": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+   "side": "yes",
+   "event": "KXNCAAFGAME-26DEC28ARMYVT",
+   "game": "26DEC28ARMYVT",
+   "sport": "Football",
+   "model_key": "cfb",
+   "mtype": "winner",
+   "line": null,
+   "tour": "College Football",
+   "tournament": "Army at Virginia Tech",
+   "matchup": "Army at Virginia Tech",
+   "surface": "",
+   "pick": "Army to win",
+   "opponent": "",
+   "market": "Army to win",
+   "price": 0.47,
+   "model_prob": 0.599,
+   "raw_prob": 0.733,
+   "edge": 0.112,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-24T19:56:36.402310+00:00",
+   "expected_end": "2026-12-28T22:00:00+00:00",
+   "start_est": "2026-12-28T19:00:00+00:00",
+   "status": "win",
+   "latest_price": 0.625,
+   "close_price": 0.625,
+   "pnl": 0.55,
+   "why": "Ratings 1591 vs 1477, neutral site. Point differential last 5: -13 vs -69. Days of rest 15 vs 29. Model gives Army 73%. Blended with the market that's 53% vs a 47% price. Sharp sportsbook price (Pinnacle) says 46%.",
+   "trend": 0.0,
+   "new_market": true,
+   "trust": 0.25,
+   "sharp_prob": 0.4604,
+   "sharp_source": "Pinnacle",
+   "research": "",
+   "sources": [],
+   "expert_lean": "none",
+   "graded": "2026-12-28T22:20:16.020752+00:00"
+  },
   {
    "id": "KXNFLTOTAL-26DEC27JACDAL-51:no",
    "ticker": "KXNFLTOTAL-26DEC27JACDAL-51",
@@ -25854,86 +25803,6 @@
    "sources": [],
    "expert_lean": "none",
    "graded": "2026-12-06T11:44:00.865643+00:00"
-  },
-  {
-   "id": "KXSWISSLEAGUETOTAL-26DEC05FCZLUG-3",
-   "ticker": "KXSWISSLEAGUETOTAL-26DEC05FCZLUG-3",
-   "side": "yes",
-   "event": "KXSWISSLEAGUETOTAL-26DEC05FCZLUG",
-   "game": "26DEC05FCZLUG",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "total",
-   "line": 2.5,
-   "tour": "Swiss Super League",
-   "tournament": "Zurich vs Lugano",
-   "matchup": "Zurich vs Lugano",
-   "surface": "",
-   "pick": "Over 2.5 goals scored",
-   "opponent": "",
-   "market": "Over 2.5 goals scored",
-   "price": 0.65,
-   "model_prob": 0.716,
-   "raw_prob": 0.791,
-   "edge": 0.05,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-05T02:52:42.164402+00:00",
-   "expected_end": "2026-12-05T22:30:00+00:00",
-   "start_est": "2026-12-05T19:30:00+00:00",
-   "status": "loss",
-   "latest_price": 0.645,
-   "close_price": 0.645,
-   "pnl": -0.51,
-   "why": "Expected goals 1.73 vs 2.49 (4.21 total). Model gives \"Over 2.5 goals scored\" 79%. Blended with the market that's 71% vs a 65% price.",
-   "trend": -0.01,
-   "new_market": false,
-   "trust": 0.45,
-   "sharp_prob": null,
-   "research": "",
-   "sources": [],
-   "expert_lean": "none",
-   "graded": "2026-12-06T02:16:33.699876+00:00"
-  },
-  {
-   "id": "KXLIGAPORTUGAL1HTOTAL-26DEC05BRAARO-2:no",
-   "ticker": "KXLIGAPORTUGAL1HTOTAL-26DEC05BRAARO-2",
-   "side": "no",
-   "event": "KXLIGAPORTUGAL1HTOTAL-26DEC05BRAARO",
-   "game": "26DEC05BRAARO",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "total_1h",
-   "line": 1.5,
-   "tour": "Liga Portugal",
-   "tournament": "Braga vs Arouca",
-   "matchup": "Braga vs Arouca",
-   "surface": "",
-   "pick": "Under 1.5 1H goals scored",
-   "opponent": "",
-   "market": "Under 1.5 1H goals scored",
-   "price": 0.69,
-   "model_prob": 0.77,
-   "raw_prob": 0.817,
-   "edge": 0.065,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-05T02:52:42.164402+00:00",
-   "expected_end": "2026-12-05T23:30:00+00:00",
-   "start_est": "2026-12-05T20:30:00+00:00",
-   "status": "loss",
-   "latest_price": 0.665,
-   "close_price": 0.665,
-   "pnl": -0.51,
-   "why": "Expected goals 0.45 vs 0.32 (0.78 total). Model gives \"Under 1.5 1H goals scored\" 82%. Blended with the market that's 75% vs a 69% price.",
-   "trend": 0.0,
-   "new_market": true,
-   "trust": 0.36,
-   "sharp_prob": null,
-   "research": "",
-   "sources": [],
-   "expert_lean": "none",
-   "graded": "2026-12-06T02:16:33.557757+00:00"
   }
  ],
  "by_tour": {
@@ -27382,6 +27251,412 @@
   }
  ],
  "reports": [
+  {
+   "week_ending": "2026-12-28",
+   "week": {
+    "picks": 62,
+    "wins": 33,
+    "losses": 29,
+    "units": 2.38,
+    "staked": 32.0,
+    "roi": 0.074,
+    "beat_price": 0.323,
+    "clv": -0.0101,
+    "clv_picks": 58
+   },
+   "all_time": {
+    "picks": 1994,
+    "wins": 829,
+    "losses": 1165,
+    "units": -72.88,
+    "staked": 1097.5,
+    "roi": -0.066,
+    "beat_price": 0.305,
+    "clv": -0.0046,
+    "clv_picks": 1630
+   },
+   "by_tier": {
+    "B": {
+     "picks": 1,
+     "wins": 1,
+     "losses": 0,
+     "units": 0.58,
+     "staked": 1.5,
+     "roi": 0.387,
+     "beat_price": 1.0,
+     "clv": 0.015,
+     "clv_picks": 1
+    },
+    "C": {
+     "picks": 1,
+     "wins": 0,
+     "losses": 1,
+     "units": -0.53,
+     "staked": 0.5,
+     "roi": -1.06,
+     "beat_price": 0.0,
+     "clv": -0.015,
+     "clv_picks": 1
+    },
+    "W": {
+     "picks": 60,
+     "wins": 32,
+     "losses": 28,
+     "units": 2.33,
+     "staked": 30.0,
+     "roi": 0.078,
+     "beat_price": 0.317,
+     "clv": -0.0104,
+     "clv_picks": 56
+    }
+   },
+   "by_tour": {
+    "Belgian Pro League": {
+     "picks": 5,
+     "wins": 4,
+     "losses": 1,
+     "units": 1.39,
+     "staked": 2.5,
+     "roi": 0.556,
+     "beat_price": 0.4,
+     "clv": -0.009,
+     "clv_picks": 5
+    },
+    "College Football": {
+     "picks": 16,
+     "wins": 7,
+     "losses": 9,
+     "units": -1.08,
+     "staked": 8.0,
+     "roi": -0.135,
+     "beat_price": 0.5,
+     "clv": -0.0006,
+     "clv_picks": 16
+    },
+    "EFL Championship": {
+     "picks": 6,
+     "wins": 5,
+     "losses": 1,
+     "units": 0.53,
+     "staked": 3.0,
+     "roi": 0.177,
+     "beat_price": 0.0,
+     "clv": -0.0075,
+     "clv_picks": 4
+    },
+    "La Liga": {
+     "picks": 1,
+     "wins": 0,
+     "losses": 1,
+     "units": -0.53,
+     "staked": 0.5,
+     "roi": -1.06,
+     "beat_price": 1.0,
+     "clv": 0.005,
+     "clv_picks": 1
+    },
+    "Liga Portugal": {
+     "picks": 4,
+     "wins": 4,
+     "losses": 0,
+     "units": 1.45,
+     "staked": 2.0,
+     "roi": 0.725,
+     "beat_price": 0.5,
+     "clv": 0.0025,
+     "clv_picks": 4
+    },
+    "NFL": {
+     "picks": 16,
+     "wins": 6,
+     "losses": 10,
+     "units": -0.1,
+     "staked": 8.0,
+     "roi": -0.013,
+     "beat_price": 0.25,
+     "clv": -0.0212,
+     "clv_picks": 16
+    },
+    "Premier League": {
+     "picks": 11,
+     "wins": 5,
+     "losses": 6,
+     "units": 0.26,
+     "staked": 6.5,
+     "roi": 0.04,
+     "beat_price": 0.182,
+     "clv": -0.0165,
+     "clv_picks": 10
+    },
+    "Scottish Premiership": {
+     "picks": 3,
+     "wins": 2,
+     "losses": 1,
+     "units": 0.46,
+     "staked": 1.5,
+     "roi": 0.307,
+     "beat_price": 0.333,
+     "clv": -0.005,
+     "clv_picks": 2
+    }
+   },
+   "by_sport": {
+    "Football": {
+     "picks": 32,
+     "wins": 13,
+     "losses": 19,
+     "units": -1.18,
+     "staked": 16.0,
+     "roi": -0.074,
+     "beat_price": 0.375,
+     "clv": -0.0109,
+     "clv_picks": 32
+    },
+    "Soccer": {
+     "picks": 30,
+     "wins": 20,
+     "losses": 10,
+     "units": 3.56,
+     "staked": 16.0,
+     "roi": 0.223,
+     "beat_price": 0.267,
+     "clv": -0.009,
+     "clv_picks": 26
+    }
+   },
+   "by_expert_lean": {
+    "null": {
+     "picks": 3,
+     "wins": 3,
+     "losses": 0,
+     "units": 12.26,
+     "staked": 9.0,
+     "roi": 1.362,
+     "beat_price": 0.333,
+     "clv": 0.0,
+     "clv_picks": 2
+    },
+    "none": {
+     "picks": 1991,
+     "wins": 826,
+     "losses": 1165,
+     "units": -85.14,
+     "staked": 1088.5,
+     "roi": -0.078,
+     "beat_price": 0.305,
+     "clv": -0.0046,
+     "clv_picks": 1628
+    }
+   },
+   "yours_week": {
+    "picks": 0,
+    "wins": 0,
+    "losses": 0,
+    "units": 0,
+    "staked": 0,
+    "roi": 0.0,
+    "beat_price": null,
+    "clv": null,
+    "clv_picks": 0
+   },
+   "calibration": {
+    "20-30%": {
+     "n": 150,
+     "hit": 0.22
+    },
+    "30-40%": {
+     "n": 321,
+     "hit": 0.265
+    },
+    "40-50%": {
+     "n": 459,
+     "hit": 0.362
+    },
+    "50-60%": {
+     "n": 619,
+     "hit": 0.459
+    },
+    "60-70%": {
+     "n": 282,
+     "hit": 0.546
+    },
+    "70-80%": {
+     "n": 92,
+     "hit": 0.63
+    },
+    "80-90%": {
+     "n": 52,
+     "hit": 0.635
+    },
+    "90-100%": {
+     "n": 19,
+     "hit": 0.842
+    }
+   },
+   "changes": [],
+   "models": {
+    "tennis": {
+     "matches": 25122,
+     "training_rows": 17833,
+     "holdout": {
+      "from": "2026-10-18",
+      "matches": 2675,
+      "elo_log_loss": 0.6568,
+      "model_log_loss": 0.6548,
+      "elo_accuracy": 0.601,
+      "model_accuracy": 0.605
+     },
+     "using": "full",
+     "weights": {
+      "elo": 1.972,
+      "dominance": 0.0,
+      "rank": 0.0,
+      "h2h": 0.428,
+      "form": -0.324,
+      "fatigue_games": -0.269,
+      "fatigue_matches": 0.094,
+      "rest": -0.029,
+      "travel": 0.131,
+      "altitude": 0.0,
+      "best_of_5": 0.566
+     }
+    },
+    "soccer": {
+     "matches": 83841,
+     "from_kalshi": 263,
+     "training_rows": 81973,
+     "totals_bias": -0.005,
+     "totals": {
+      "matches": 6721,
+      "model_log_loss": 0.6946,
+      "market_log_loss": 0.6684,
+      "best_weight": 0.0
+     },
+     "holdout": {
+      "matches": 12296,
+      "rating_log_loss": 1.0092,
+      "model_log_loss": 1.0073,
+      "rating_accuracy": 0.501,
+      "model_accuracy": 0.505
+     },
+     "using": "full",
+     "market": {
+      "market_log_loss": 0.9885,
+      "model_log_loss": 1.0076,
+      "best_weight": 0.0,
+      "backtest_weight": 0.25,
+      "matches": 12035
+     },
+     "backtest": {
+      "bets": 64,
+      "wins": 21,
+      "units": 13.7,
+      "roi": 0.137
+     },
+     "weights": {
+      "rating": 1.605,
+      "chance_quality": 0.402,
+      "goal_diff_form": 0.031,
+      "rest": -0.068
+     },
+     "goals_scale": 0.984
+    },
+    "mlb": {
+     "training_rows": 14746,
+     "holdout": {
+      "matches": 2212,
+      "rating_log_loss": 0.6834,
+      "model_log_loss": 0.6818,
+      "rating_accuracy": 0.555,
+      "model_accuracy": 0.568
+     },
+     "using": "full",
+     "weights": {
+      "home_field": 0.126,
+      "rating": 1.547,
+      "starting_pitcher": 0.078,
+      "run_diff_form": 0.017,
+      "rest": 0.074,
+      "pitcher_fip": 0.11
+     },
+     "matches": 14825,
+     "runs_scale": 1.01
+    },
+    "nfl": {
+     "training_rows": 4549,
+     "holdout": {
+      "matches": 683,
+      "rating_log_loss": 0.614,
+      "model_log_loss": 0.6076,
+      "rating_accuracy": 0.656,
+      "model_accuracy": 0.657
+     },
+     "using": "full",
+     "market": {
+      "market_log_loss": 0.593,
+      "model_log_loss": 0.6076,
+      "best_weight": 0.0,
+      "backtest_weight": 0.25,
+      "matches": 683
+     },
+     "backtest": {
+      "bets": 14,
+      "wins": 3,
+      "units": -12.2,
+      "roi": -0.507
+     },
+     "weights": {
+      "home_field": 0.247,
+      "rating": 1.575,
+      "rest": 0.262,
+      "point_diff_form": 0.199,
+      "qb_change": 0.301,
+      "epa": 0.174
+     },
+     "matches": 4602,
+     "totals": {
+      "matches": 672,
+      "model_log_loss": 0.7293,
+      "market_log_loss": 0.6931,
+      "best_weight": 0.0
+     }
+    },
+    "cfb": {
+     "training_rows": 30794,
+     "holdout": {
+      "matches": 4620,
+      "rating_log_loss": 0.5069,
+      "model_log_loss": 0.5058,
+      "rating_accuracy": 0.747,
+      "model_accuracy": 0.746
+     },
+     "using": "full",
+     "market": {
+      "market_log_loss": 0.5324,
+      "model_log_loss": 0.595,
+      "best_weight": 0.0,
+      "backtest_weight": 0.25,
+      "matches": 1746
+     },
+     "backtest": {
+      "bets": 88,
+      "wins": 31,
+      "units": 19.4,
+      "roi": 0.116
+     },
+     "weights": {
+      "home_field": 0.369,
+      "rating": 2.975,
+      "rest": 0.063,
+      "point_diff_form": 0.315,
+      "qb_change": 0.0,
+      "epa": 0.0
+     },
+     "matches": 31872
+    }
+   },
+   "ai_note": "AI reflection unavailable this week."
+  },
   {
    "week_ending": "2026-12-21",
    "week": {
@@ -33588,458 +33863,6 @@
       "epa": 0.0
      },
      "matches": 29973
-    }
-   },
-   "ai_note": "AI reflection unavailable this week."
-  },
-  {
-   "week_ending": "2026-10-05",
-   "week": {
-    "picks": 154,
-    "wins": 80,
-    "losses": 74,
-    "units": 15.62,
-    "staked": 84.5,
-    "roi": 0.185,
-    "beat_price": 0.292,
-    "clv": -0.0043,
-    "clv_picks": 140
-   },
-   "all_time": {
-    "picks": 381,
-    "wins": 162,
-    "losses": 219,
-    "units": 0.44,
-    "staked": 238.5,
-    "roi": 0.002,
-    "beat_price": 0.268,
-    "clv": -0.0068,
-    "clv_picks": 354
-   },
-   "by_tier": {
-    "A": {
-     "picks": 4,
-     "wins": 3,
-     "losses": 1,
-     "units": 4.11,
-     "staked": 4.5,
-     "roi": 0.913,
-     "beat_price": 0.5,
-     "clv": -0.0025,
-     "clv_picks": 4
-    },
-    "B": {
-     "picks": 32,
-     "wins": 12,
-     "losses": 20,
-     "units": -1.51,
-     "staked": 21.0,
-     "roi": -0.072,
-     "beat_price": 0.125,
-     "clv": -0.0046,
-     "clv_picks": 26
-    },
-    "W": {
-     "picks": 118,
-     "wins": 65,
-     "losses": 53,
-     "units": 13.02,
-     "staked": 59.0,
-     "roi": 0.221,
-     "beat_price": 0.331,
-     "clv": -0.0043,
-     "clv_picks": 110
-    }
-   },
-   "by_tour": {
-    "ATP": {
-     "picks": 24,
-     "wins": 9,
-     "losses": 15,
-     "units": 1.24,
-     "staked": 12.5,
-     "roi": 0.099,
-     "beat_price": 0.125,
-     "clv": -0.0042,
-     "clv_picks": 18
-    },
-    "ATP Challenger": {
-     "picks": 17,
-     "wins": 8,
-     "losses": 9,
-     "units": 0.28,
-     "staked": 10.5,
-     "roi": 0.027,
-     "beat_price": 0.176,
-     "clv": -0.0042,
-     "clv_picks": 12
-    },
-    "Argentina Primera": {
-     "picks": 3,
-     "wins": 2,
-     "losses": 1,
-     "units": 0.07,
-     "staked": 1.5,
-     "roi": 0.047,
-     "beat_price": 0.333,
-     "clv": -0.0017,
-     "clv_picks": 3
-    },
-    "Brasileirao": {
-     "picks": 1,
-     "wins": 1,
-     "losses": 0,
-     "units": 0.62,
-     "staked": 0.5,
-     "roi": 1.24,
-     "beat_price": 0.0,
-     "clv": -0.015,
-     "clv_picks": 1
-    },
-    "College Football": {
-     "picks": 60,
-     "wins": 31,
-     "losses": 29,
-     "units": 4.94,
-     "staked": 30.5,
-     "roi": 0.162,
-     "beat_price": 0.333,
-     "clv": -0.0069,
-     "clv_picks": 59
-    },
-    "MLB": {
-     "picks": 15,
-     "wins": 11,
-     "losses": 4,
-     "units": 4.0,
-     "staked": 7.5,
-     "roi": 0.533,
-     "beat_price": 0.467,
-     "clv": 0.003,
-     "clv_picks": 15
-    },
-    "MLS": {
-     "picks": 2,
-     "wins": 0,
-     "losses": 2,
-     "units": -1.05,
-     "staked": 1.0,
-     "roi": -1.05,
-     "beat_price": 0.5,
-     "clv": -0.01,
-     "clv_picks": 2
-    },
-    "NFL": {
-     "picks": 16,
-     "wins": 11,
-     "losses": 5,
-     "units": 5.13,
-     "staked": 8.0,
-     "roi": 0.641,
-     "beat_price": 0.438,
-     "clv": -0.0016,
-     "clv_picks": 16
-    },
-    "WTA": {
-     "picks": 14,
-     "wins": 7,
-     "losses": 7,
-     "units": 1.44,
-     "staked": 11.5,
-     "roi": 0.125,
-     "beat_price": 0.214,
-     "clv": -0.0025,
-     "clv_picks": 12
-    },
-    "WTA Challenger": {
-     "picks": 2,
-     "wins": 0,
-     "losses": 2,
-     "units": -1.05,
-     "staked": 1.0,
-     "roi": -1.05,
-     "beat_price": 0.0,
-     "clv": -0.01,
-     "clv_picks": 2
-    }
-   },
-   "by_sport": {
-    "Baseball": {
-     "picks": 15,
-     "wins": 11,
-     "losses": 4,
-     "units": 4.0,
-     "staked": 7.5,
-     "roi": 0.533,
-     "beat_price": 0.467,
-     "clv": 0.003,
-     "clv_picks": 15
-    },
-    "Football": {
-     "picks": 76,
-     "wins": 42,
-     "losses": 34,
-     "units": 10.07,
-     "staked": 38.5,
-     "roi": 0.262,
-     "beat_price": 0.355,
-     "clv": -0.0057,
-     "clv_picks": 75
-    },
-    "Soccer": {
-     "picks": 6,
-     "wins": 3,
-     "losses": 3,
-     "units": -0.36,
-     "staked": 3.0,
-     "roi": -0.12,
-     "beat_price": 0.333,
-     "clv": -0.0067,
-     "clv_picks": 6
-    },
-    "Tennis": {
-     "picks": 57,
-     "wins": 24,
-     "losses": 33,
-     "units": 1.91,
-     "staked": 35.5,
-     "roi": 0.054,
-     "beat_price": 0.158,
-     "clv": -0.004,
-     "clv_picks": 44
-    }
-   },
-   "by_expert_lean": {
-    "null": {
-     "picks": 3,
-     "wins": 3,
-     "losses": 0,
-     "units": 12.26,
-     "staked": 9.0,
-     "roi": 1.362,
-     "beat_price": 0.333,
-     "clv": 0.0,
-     "clv_picks": 2
-    },
-    "none": {
-     "picks": 378,
-     "wins": 159,
-     "losses": 219,
-     "units": -11.82,
-     "staked": 229.5,
-     "roi": -0.052,
-     "beat_price": 0.267,
-     "clv": -0.0069,
-     "clv_picks": 352
-    }
-   },
-   "yours_week": {
-    "picks": 0,
-    "wins": 0,
-    "losses": 0,
-    "units": 0,
-    "staked": 0,
-    "roi": 0.0,
-    "beat_price": null,
-    "clv": null,
-    "clv_picks": 0
-   },
-   "calibration": {
-    "20-30%": {
-     "n": 23,
-     "hit": 0.261
-    },
-    "30-40%": {
-     "n": 77,
-     "hit": 0.299
-    },
-    "40-50%": {
-     "n": 91,
-     "hit": 0.363
-    },
-    "50-60%": {
-     "n": 102,
-     "hit": 0.471
-    },
-    "60-70%": {
-     "n": 56,
-     "hit": 0.589
-    },
-    "70-80%": {
-     "n": 20,
-     "hit": 0.6
-    },
-    "80-90%": {
-     "n": 11,
-     "hit": 0.636
-    },
-    "90-100%": {
-     "n": 1,
-     "hit": 0.0
-    }
-   },
-   "changes": [
-    "Tennis (TENNIS): trust in the model vs the market changed from 50% to 34% based on 344 finished Kalshi markets it tracked"
-   ],
-   "models": {
-    "tennis": {
-     "matches": 20710,
-     "training_rows": 14325,
-     "holdout": {
-      "from": "2026-08-31",
-      "matches": 2149,
-      "elo_log_loss": 0.6537,
-      "model_log_loss": 0.6483,
-      "elo_accuracy": 0.614,
-      "model_accuracy": 0.623
-     },
-     "using": "full",
-     "weights": {
-      "elo": 2.074,
-      "dominance": 0.0,
-      "rank": 0.0,
-      "h2h": 0.473,
-      "form": -0.587,
-      "fatigue_games": -0.214,
-      "fatigue_matches": 0.086,
-      "rest": 0.015,
-      "travel": 0.147,
-      "altitude": 0.0,
-      "best_of_5": 0.564
-     }
-    },
-    "soccer": {
-     "matches": 81782,
-     "from_kalshi": 189,
-     "training_rows": 79914,
-     "totals_bias": -0.002,
-     "totals": {
-      "matches": 6553,
-      "model_log_loss": 0.6978,
-      "market_log_loss": 0.6703,
-      "best_weight": 0.0
-     },
-     "holdout": {
-      "matches": 11988,
-      "rating_log_loss": 1.0118,
-      "model_log_loss": 1.0101,
-      "rating_accuracy": 0.499,
-      "model_accuracy": 0.502
-     },
-     "using": "full",
-     "market": {
-      "market_log_loss": 0.9916,
-      "model_log_loss": 1.0105,
-      "best_weight": 0.0,
-      "backtest_weight": 0.25,
-      "matches": 11801
-     },
-     "backtest": {
-      "bets": 73,
-      "wins": 23,
-      "units": 10.0,
-      "roi": 0.09
-     },
-     "weights": {
-      "rating": 1.607,
-      "chance_quality": 0.397,
-      "goal_diff_form": 0.029,
-      "rest": -0.062
-     },
-     "goals_scale": 0.988
-    },
-    "mlb": {
-     "training_rows": 14721,
-     "holdout": {
-      "matches": 2209,
-      "rating_log_loss": 0.6835,
-      "model_log_loss": 0.6819,
-      "rating_accuracy": 0.554,
-      "model_accuracy": 0.567
-     },
-     "using": "full",
-     "weights": {
-      "home_field": 0.127,
-      "rating": 1.54,
-      "starting_pitcher": 0.079,
-      "run_diff_form": 0.017,
-      "rest": 0.078,
-      "pitcher_fip": 0.111
-     },
-     "matches": 14800,
-     "runs_scale": 1.011
-    },
-    "nfl": {
-     "training_rows": 4375,
-     "holdout": {
-      "matches": 657,
-      "rating_log_loss": 0.6257,
-      "model_log_loss": 0.6218,
-      "rating_accuracy": 0.656,
-      "model_accuracy": 0.645
-     },
-     "using": "full",
-     "market": {
-      "market_log_loss": 0.6051,
-      "model_log_loss": 0.6218,
-      "best_weight": 0.0,
-      "backtest_weight": 0.25,
-      "matches": 657
-     },
-     "backtest": {
-      "bets": 15,
-      "wins": 5,
-      "units": -4.6,
-      "roi": -0.178
-     },
-     "weights": {
-      "home_field": 0.256,
-      "rating": 1.529,
-      "rest": 0.242,
-      "point_diff_form": 0.244,
-      "qb_change": 0.278,
-      "epa": 0.156
-     },
-     "matches": 4426,
-     "totals": {
-      "matches": 645,
-      "model_log_loss": 0.7181,
-      "market_log_loss": 0.6931,
-      "best_weight": 0.0
-     }
-    },
-    "cfb": {
-     "training_rows": 28613,
-     "holdout": {
-      "matches": 4292,
-      "rating_log_loss": 0.497,
-      "model_log_loss": 0.4962,
-      "rating_accuracy": 0.751,
-      "model_accuracy": 0.75
-     },
-     "using": "rating",
-     "market": {
-      "market_log_loss": 0.5001,
-      "model_log_loss": 0.5708,
-      "best_weight": 0.0,
-      "backtest_weight": 0.25,
-      "matches": 1135
-     },
-     "backtest": {
-      "bets": 78,
-      "wins": 32,
-      "units": 25.0,
-      "roi": 0.159
-     },
-     "weights": {
-      "home_field": 0.365,
-      "rating": 3.583,
-      "rest": 0.0,
-      "point_diff_form": 0.0,
-      "qb_change": 0.0,
-      "epa": 0.0
-     },
-     "matches": 29696
     }
    },
    "ai_note": "AI reflection unavailable this week."
