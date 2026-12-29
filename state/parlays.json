@@ -1301,5 +1301,85 @@
     "expected_end": "2026-12-31T23:45:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202612290439-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-29T04:39:55.694654+00:00",
+  "units": 1.0,
+  "price": 0.1999,
+  "model_prob": 0.3451,
+  "ev": 0.726,
+  "payout_units": 4.0,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7:no",
+    "ticker": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7",
+    "side": "no",
+    "market": "No: Auburn wins by over 6.5 points",
+    "matchup": "Louisville at Auburn",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.591,
+    "edge": 0.144,
+    "expected_end": "2026-12-30T19:30:00+00:00"
+   },
+   {
+    "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12:no",
+    "ticker": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12",
+    "side": "no",
+    "market": "No: South Carolina wins by over 11.5 points",
+    "matchup": "East Carolina at South Carolina",
+    "sport": "Football",
+    "price": 0.43,
+    "model_prob": 0.584,
+    "edge": 0.137,
+    "expected_end": "2026-12-29T22:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612290439-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-29T04:39:55.694688+00:00",
+  "units": 1.0,
+  "price": 0.1649,
+  "model_prob": 0.2771,
+  "ev": 0.68,
+  "payout_units": 5.1,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
+    "ticker": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
+    "side": "yes",
+    "market": "Over 24.5 points",
+    "matchup": "Texas at Wake Forest",
+    "sport": "Football",
+    "price": 0.37,
+    "model_prob": 0.515,
+    "edge": 0.129,
+    "expected_end": "2027-01-02T04:00:00+00:00"
+   },
+   {
+    "id": "KXNCAAFTOTAL-26DEC31USCMISS-62:no",
+    "ticker": "KXNCAAFTOTAL-26DEC31USCMISS-62",
+    "side": "no",
+    "market": "Under 61.5 points",
+    "matchup": "USC at Ole Miss",
+    "sport": "Football",
+    "price": 0.41,
+    "model_prob": 0.538,
+    "edge": 0.111,
+    "expected_end": "2026-12-31T23:45:00+00:00"
+   }
+  ]
  }
 ]
