@@ -1052,8 +1052,8 @@
   "model_prob": 0.2996,
   "ev": 0.847,
   "payout_units": 5.2,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7:no",
@@ -1065,7 +1065,8 @@
     "price": 0.43,
     "model_prob": 0.591,
     "edge": 0.144,
-    "expected_end": "2026-12-30T19:30:00+00:00"
+    "expected_end": "2026-12-30T19:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12:no",
@@ -1090,9 +1091,11 @@
     "price": 0.8,
     "model_prob": 0.868,
     "edge": 0.057,
-    "expected_end": "2026-12-30T23:15:00+00:00"
+    "expected_end": "2026-12-30T23:15:00+00:00",
+    "result": "loss"
    }
-  ]
+  ],
+  "graded": "2026-12-31T01:03:19.217058+00:00"
  },
  {
   "id": "PARLAY-202612280250-2",
@@ -1146,8 +1149,8 @@
   "model_prob": 0.3451,
   "ev": 0.726,
   "payout_units": 4.0,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7:no",
@@ -1159,7 +1162,8 @@
     "price": 0.43,
     "model_prob": 0.591,
     "edge": 0.144,
-    "expected_end": "2026-12-30T19:30:00+00:00"
+    "expected_end": "2026-12-30T19:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR12:no",
@@ -1174,7 +1178,8 @@
     "expected_end": "2026-12-29T22:00:00+00:00",
     "result": "win"
    }
-  ]
+  ],
+  "graded": "2026-12-31T01:03:19.321267+00:00"
  },
  {
   "id": "PARLAY-202612290439-2",
@@ -1227,8 +1232,8 @@
   "model_prob": 0.3044,
   "ev": 0.762,
   "payout_units": 4.8,
-  "status": "pending",
-  "pnl": null,
+  "status": "loss",
+  "pnl": -1.0,
   "legs": [
    {
     "id": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB7:no",
@@ -1240,7 +1245,8 @@
     "price": 0.43,
     "model_prob": 0.591,
     "edge": 0.144,
-    "expected_end": "2026-12-30T19:30:00+00:00"
+    "expected_end": "2026-12-30T19:30:00+00:00",
+    "result": "loss"
    },
    {
     "id": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
@@ -1254,7 +1260,8 @@
     "edge": 0.129,
     "expected_end": "2027-01-02T04:00:00+00:00"
    }
-  ]
+  ],
+  "graded": "2026-12-31T01:03:19.543270+00:00"
  },
  {
   "id": "PARLAY-202612300241-2",
@@ -1293,6 +1300,86 @@
     "model_prob": 0.538,
     "edge": 0.111,
     "expected_end": "2026-12-31T23:45:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612310103-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-31T01:03:21.211437+00:00",
+  "units": 1.0,
+  "price": 0.1844,
+  "model_prob": 0.3064,
+  "ev": 0.662,
+  "payout_units": 4.4,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
+    "ticker": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
+    "side": "yes",
+    "market": "Over 24.5 points",
+    "matchup": "Texas at Wake Forest",
+    "sport": "Football",
+    "price": 0.37,
+    "model_prob": 0.515,
+    "edge": 0.129,
+    "expected_end": "2027-01-02T04:00:00+00:00"
+   },
+   {
+    "id": "KXNFLRSHYDS-27JAN03NYGDAL-NYGTTRACY29-40:no",
+    "ticker": "KXNFLRSHYDS-27JAN03NYGDAL-NYGTTRACY29-40",
+    "side": "no",
+    "market": "Tyrone Tracy Jr.: under 40",
+    "matchup": "NYG at DAL",
+    "sport": "Football",
+    "price": 0.46,
+    "model_prob": 0.595,
+    "edge": 0.118,
+    "expected_end": "2027-01-03T21:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202612310103-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2026-12-31T01:03:21.211468+00:00",
+  "units": 1.0,
+  "price": 0.2192,
+  "model_prob": 0.3394,
+  "ev": 0.548,
+  "payout_units": 3.6,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-27JAN02MEMLT-MEM7:no",
+    "ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM7",
+    "side": "no",
+    "market": "No: Memphis wins by over 6.5 points",
+    "matchup": "Memphis at Louisiana Tech",
+    "sport": "Football",
+    "price": 0.37,
+    "model_prob": 0.505,
+    "edge": 0.119,
+    "expected_end": "2027-01-02T23:30:00+00:00"
+   },
+   {
+    "id": "KXNFLRSHYDS-27JAN03SEACAR-CARCHUBBARD30-70",
+    "ticker": "KXNFLRSHYDS-27JAN03SEACAR-CARCHUBBARD30-70",
+    "side": "yes",
+    "market": "Chuba Hubbard: 70+",
+    "matchup": "SEA at CAR",
+    "sport": "Football",
+    "price": 0.55,
+    "model_prob": 0.672,
+    "edge": 0.105,
+    "expected_end": "2027-01-03T21:00:00+00:00"
    }
   ]
  }
