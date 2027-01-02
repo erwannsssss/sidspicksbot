@@ -1382,5 +1382,85 @@
     "expected_end": "2027-01-03T21:00:00+00:00"
    }
   ]
+ },
+ {
+  "id": "PARLAY-202701020115-1",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2027-01-02T01:15:26.258852+00:00",
+  "units": 1.0,
+  "price": 0.2708,
+  "model_prob": 0.3998,
+  "ev": 0.476,
+  "payout_units": 2.7,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNFLRSHYDS-27JAN03NYGDAL-NYGTTRACY29-40:no",
+    "ticker": "KXNFLRSHYDS-27JAN03NYGDAL-NYGTTRACY29-40",
+    "side": "no",
+    "market": "Tyrone Tracy Jr.: under 40",
+    "matchup": "NYG at DAL",
+    "sport": "Football",
+    "price": 0.46,
+    "model_prob": 0.595,
+    "edge": 0.118,
+    "expected_end": "2027-01-03T21:00:00+00:00"
+   },
+   {
+    "id": "KXNFLRSHYDS-27JAN03SEACAR-CARCHUBBARD30-70",
+    "ticker": "KXNFLRSHYDS-27JAN03SEACAR-CARCHUBBARD30-70",
+    "side": "yes",
+    "market": "Chuba Hubbard: 70+",
+    "matchup": "SEA at CAR",
+    "sport": "Football",
+    "price": 0.55,
+    "model_prob": 0.672,
+    "edge": 0.105,
+    "expected_end": "2027-01-03T21:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "PARLAY-202701020115-2",
+  "tier": "P",
+  "sport": "Parlay",
+  "kind": "watchlist",
+  "made": "2027-01-02T01:15:26.258880+00:00",
+  "units": 1.0,
+  "price": 0.2307,
+  "model_prob": 0.3389,
+  "ev": 0.469,
+  "payout_units": 3.3,
+  "status": "pending",
+  "pnl": null,
+  "legs": [
+   {
+    "id": "KXNCAAFSPREAD-27JAN02MEMLT-MEM7:no",
+    "ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM7",
+    "side": "no",
+    "market": "No: Memphis wins by over 6.5 points",
+    "matchup": "Memphis at Louisiana Tech",
+    "sport": "Football",
+    "price": 0.37,
+    "model_prob": 0.505,
+    "edge": 0.119,
+    "expected_end": "2027-01-02T23:30:00+00:00"
+   },
+   {
+    "id": "KXNFLRECYDS-27JAN03LARTB-TBEEGBUKA2-30",
+    "ticker": "KXNFLRECYDS-27JAN03LARTB-TBEEGBUKA2-30",
+    "side": "yes",
+    "market": "Emeka Egbuka: 30+",
+    "matchup": "LA at TB",
+    "sport": "Football",
+    "price": 0.58,
+    "model_prob": 0.671,
+    "edge": 0.074,
+    "expected_end": "2027-01-03T21:00:00+00:00"
+   }
+  ]
  }
 ]

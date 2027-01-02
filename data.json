@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T19:51:48.542137+00:00",
- "status_note": "Last run found 1 new pick(s) and graded 13.",
+ "updated": "2027-01-02T01:16:59.401228+00:00",
+ "status_note": "Last run found 2 new pick(s) and graded 3.",
  "bankroll": 80.29,
  "protection": {
   "bankroll": 80.29,
@@ -11217,6 +11217,86 @@
       "expected_end": "2027-01-03T21:00:00+00:00"
      }
     ]
+   },
+   {
+    "id": "PARLAY-202701020115-1",
+    "tier": "P",
+    "sport": "Parlay",
+    "kind": "watchlist",
+    "made": "2027-01-02T01:15:26.258852+00:00",
+    "units": 1.0,
+    "price": 0.2708,
+    "model_prob": 0.3998,
+    "ev": 0.476,
+    "payout_units": 2.7,
+    "status": "pending",
+    "pnl": null,
+    "legs": [
+     {
+      "id": "KXNFLRSHYDS-27JAN03NYGDAL-NYGTTRACY29-40:no",
+      "ticker": "KXNFLRSHYDS-27JAN03NYGDAL-NYGTTRACY29-40",
+      "side": "no",
+      "market": "Tyrone Tracy Jr.: under 40",
+      "matchup": "NYG at DAL",
+      "sport": "Football",
+      "price": 0.46,
+      "model_prob": 0.595,
+      "edge": 0.118,
+      "expected_end": "2027-01-03T21:00:00+00:00"
+     },
+     {
+      "id": "KXNFLRSHYDS-27JAN03SEACAR-CARCHUBBARD30-70",
+      "ticker": "KXNFLRSHYDS-27JAN03SEACAR-CARCHUBBARD30-70",
+      "side": "yes",
+      "market": "Chuba Hubbard: 70+",
+      "matchup": "SEA at CAR",
+      "sport": "Football",
+      "price": 0.55,
+      "model_prob": 0.672,
+      "edge": 0.105,
+      "expected_end": "2027-01-03T21:00:00+00:00"
+     }
+    ]
+   },
+   {
+    "id": "PARLAY-202701020115-2",
+    "tier": "P",
+    "sport": "Parlay",
+    "kind": "watchlist",
+    "made": "2027-01-02T01:15:26.258880+00:00",
+    "units": 1.0,
+    "price": 0.2307,
+    "model_prob": 0.3389,
+    "ev": 0.469,
+    "payout_units": 3.3,
+    "status": "pending",
+    "pnl": null,
+    "legs": [
+     {
+      "id": "KXNCAAFSPREAD-27JAN02MEMLT-MEM7:no",
+      "ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM7",
+      "side": "no",
+      "market": "No: Memphis wins by over 6.5 points",
+      "matchup": "Memphis at Louisiana Tech",
+      "sport": "Football",
+      "price": 0.37,
+      "model_prob": 0.505,
+      "edge": 0.119,
+      "expected_end": "2027-01-02T23:30:00+00:00"
+     },
+     {
+      "id": "KXNFLRECYDS-27JAN03LARTB-TBEEGBUKA2-30",
+      "ticker": "KXNFLRECYDS-27JAN03LARTB-TBEEGBUKA2-30",
+      "side": "yes",
+      "market": "Emeka Egbuka: 30+",
+      "matchup": "LA at TB",
+      "sport": "Football",
+      "price": 0.58,
+      "model_prob": 0.671,
+      "edge": 0.074,
+      "expected_end": "2027-01-03T21:00:00+00:00"
+     }
+    ]
    }
   ],
   "done": [
@@ -12377,463 +12457,463 @@
  },
  "learning": {
   "groups": {
-   "nfl:prop_rec": {
-    "finished": 1874,
-    "games": 15,
+   "soccer:team_total": {
+    "finished": 241,
+    "games": 21,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:prop_rshyds": {
-    "finished": 1330,
-    "games": 15,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:prop_rryds": {
-    "finished": 228,
-    "games": 15,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:prop_recyds": {
-    "finished": 3307,
-    "games": 15,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:winner": {
-    "finished": 28,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread": {
-    "finished": 700,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:team_total": {
-    "finished": 620,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total": {
-    "finished": 522,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:prop_passyds": {
-    "finished": 474,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:prop_passtds": {
-    "finished": 192,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread_1h": {
-    "finished": 434,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total_1h": {
-    "finished": 292,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:period_winner_1q": {
-    "finished": 56,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread_1q": {
-    "finished": 256,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total_1q": {
-    "finished": 210,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread_2h": {
-    "finished": 434,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total_2h": {
-    "finished": 309,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:period_winner_2q": {
-    "finished": 56,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread_2q": {
-    "finished": 276,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total_2q": {
-    "finished": 274,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:period_winner_3q": {
-    "finished": 56,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread_3q": {
-    "finished": 258,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total_3q": {
-    "finished": 224,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:period_winner_4q": {
-    "finished": 56,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:spread_4q": {
-    "finished": 302,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "nfl:total_4q": {
-    "finished": 280,
-    "games": 14,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T01:15:00+00:00"
-   },
-   "soccer:spread_1h": {
-    "finished": 206,
-    "games": 74,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
-   },
-   "soccer:winner": {
-    "finished": 248,
-    "games": 83,
-    "trust": 0.26,
-    "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:btts": {
-    "finished": 166,
-    "games": 83,
+    "finished": 162,
+    "games": 81,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:spread": {
-    "finished": 510,
-    "games": 83,
+    "finished": 496,
+    "games": 81,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:total": {
-    "finished": 915,
-    "games": 83,
+    "finished": 889,
+    "games": 81,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:btts_1h": {
     "finished": 148,
     "games": 74,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
+   },
+   "soccer:spread_1h": {
+    "finished": 204,
+    "games": 74,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:total_1h": {
     "finished": 488,
     "games": 74,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:30:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
+   },
+   "soccer:winner": {
+    "finished": 239,
+    "games": 80,
+    "trust": 0.26,
+    "confidence_fix": false,
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:btts_2h": {
     "finished": 40,
     "games": 20,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-30T20:15:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:spread_2h": {
     "finished": 75,
     "games": 20,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-30T20:15:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:total_2h": {
     "finished": 120,
     "games": 20,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-30T20:15:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:first_to_score": {
     "finished": 108,
     "games": 20,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-30T20:15:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "soccer:correct_score": {
-    "finished": 330,
+    "finished": 332,
     "games": 20,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2026-12-30T20:15:00+00:00"
-   },
-   "soccer:team_total": {
-    "finished": 240,
-    "games": 20,
-    "trust": 0.25,
-    "confidence_fix": false,
-    "last": "2026-12-30T20:15:00+00:00"
+    "last": "2027-01-01T20:00:00+00:00"
    },
    "cfb:winner": {
-    "finished": 32,
-    "games": 16,
+    "finished": 36,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:spread": {
-    "finished": 934,
-    "games": 16,
+    "finished": 1048,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:total": {
-    "finished": 608,
-    "games": 16,
+    "finished": 684,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:spread_1h": {
-    "finished": 690,
-    "games": 17,
+    "finished": 733,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:total_1h": {
-    "finished": 414,
-    "games": 17,
+    "finished": 438,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:period_winner_1q": {
-    "finished": 68,
-    "games": 17,
+    "finished": 72,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:spread_1q": {
-    "finished": 336,
-    "games": 17,
+    "finished": 354,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:total_1q": {
-    "finished": 326,
-    "games": 17,
+    "finished": 346,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:period_winner_2h": {
-    "finished": 64,
-    "games": 16,
+    "finished": 72,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:period_winner_2q": {
-    "finished": 68,
-    "games": 17,
+    "finished": 72,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:spread_2q": {
-    "finished": 342,
-    "games": 17,
+    "finished": 366,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:total_2q": {
-    "finished": 364,
-    "games": 17,
+    "finished": 386,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:period_winner_3q": {
-    "finished": 64,
-    "games": 16,
+    "finished": 72,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:spread_3q": {
-    "finished": 320,
-    "games": 16,
+    "finished": 356,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:total_3q": {
-    "finished": 308,
-    "games": 16,
+    "finished": 346,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:period_winner_4q": {
-    "finished": 64,
-    "games": 16,
+    "finished": 72,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:spread_4q": {
-    "finished": 330,
-    "games": 16,
+    "finished": 368,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:total_4q": {
-    "finished": 350,
-    "games": 16,
+    "finished": 392,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T00:30:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
    },
    "cfb:team_total": {
-    "finished": 739,
-    "games": 17,
+    "finished": 803,
+    "games": 18,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T17:00:00+00:00"
+    "last": "2027-01-01T21:00:00+00:00"
+   },
+   "nfl:winner": {
+    "finished": 26,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread_1h": {
+    "finished": 404,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total_1h": {
+    "finished": 274,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:period_winner_1q": {
+    "finished": 52,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread_1q": {
+    "finished": 238,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total_1q": {
+    "finished": 196,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread_2h": {
+    "finished": 404,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total_2h": {
+    "finished": 289,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:period_winner_2q": {
+    "finished": 52,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread_2q": {
+    "finished": 256,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total_2q": {
+    "finished": 256,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:period_winner_3q": {
+    "finished": 52,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread_3q": {
+    "finished": 240,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total_3q": {
+    "finished": 210,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:period_winner_4q": {
+    "finished": 52,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread_4q": {
+    "finished": 280,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total_4q": {
+    "finished": 260,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:spread": {
+    "finished": 650,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:team_total": {
+    "finished": 578,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:total": {
+    "finished": 486,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:prop_passyds": {
+    "finished": 436,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:prop_recyds": {
+    "finished": 3041,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:prop_rshyds": {
+    "finished": 1240,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:prop_passtds": {
+    "finished": 178,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:prop_rryds": {
+    "finished": 210,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
+   },
+   "nfl:prop_rec": {
+    "finished": 1707,
+    "games": 13,
+    "trust": 0.25,
+    "confidence_fix": false,
+    "last": "2027-01-01T01:15:00+00:00"
    },
    "tennis:winner": {
-    "finished": 18,
-    "games": 9,
+    "finished": 26,
+    "games": 13,
     "trust": 0.25,
     "confidence_fix": false,
-    "last": "2027-01-01T09:10:00+00:00"
+    "last": "2027-01-01T22:10:00+00:00"
    }
   },
   "price_trend": {
    "flat": {
-    "markets": 16986,
+    "markets": 16708,
     "hit_vs_price": -0.001
    },
    "rising": {
-    "markets": 2691,
-    "hit_vs_price": 0.024
+    "markets": 2613,
+    "hit_vs_price": 0.02
    },
    "falling": {
-    "markets": 2684,
-    "hit_vs_price": -0.02
+    "markets": 2609,
+    "hit_vs_price": -0.016
    }
   }
  },
  "worker_url": "https://picks-helper.erwannsdkmarketing.workers.dev",
  "tracker": {
-  "tracked": 181937,
+  "tracked": 181627,
   "series": 4501,
   "movers": []
  },
  "models": {
   "tennis": {
-   "matches": 25136,
-   "training_rows": 17845,
+   "matches": 25141,
+   "training_rows": 17849,
    "holdout": {
-    "from": "2026-10-18",
-    "matches": 2677,
-    "elo_log_loss": 0.6569,
-    "model_log_loss": 0.6548,
-    "elo_accuracy": 0.601,
+    "from": "2026-10-19",
+    "matches": 2678,
+    "elo_log_loss": 0.6567,
+    "model_log_loss": 0.6546,
+    "elo_accuracy": 0.602,
     "model_accuracy": 0.605
    },
    "using": "full",
    "weights": {
-    "elo": 1.97,
+    "elo": 1.971,
     "dominance": 0.0,
     "rank": 0.0,
     "h2h": 0.432,
-    "form": -0.322,
+    "form": -0.324,
     "fatigue_games": -0.27,
     "fatigue_matches": 0.094,
-    "rest": -0.03,
+    "rest": -0.029,
     "travel": 0.131,
     "altitude": 0.0,
     "best_of_5": 0.567
@@ -12914,31 +12994,31 @@
    "holdout": {
     "matches": 683,
     "rating_log_loss": 0.6126,
-    "model_log_loss": 0.6073,
+    "model_log_loss": 0.6082,
     "rating_accuracy": 0.659,
     "model_accuracy": 0.653
    },
    "using": "full",
    "market": {
     "market_log_loss": 0.5921,
-    "model_log_loss": 0.6073,
+    "model_log_loss": 0.6082,
     "best_weight": 0.0,
     "backtest_weight": 0.25,
     "matches": 683
    },
    "backtest": {
-    "bets": 15,
-    "wins": 4,
-    "units": -8.5,
-    "roi": -0.341
+    "bets": 13,
+    "wins": 2,
+    "units": -13.4,
+    "roi": -0.583
    },
    "weights": {
-    "home_field": 0.247,
-    "rating": 1.582,
-    "rest": 0.265,
-    "point_diff_form": 0.201,
-    "qb_change": 0.287,
-    "epa": 0.175
+    "home_field": 0.246,
+    "rating": 1.567,
+    "rest": 0.267,
+    "point_diff_form": 0.198,
+    "qb_change": 0.331,
+    "epa": 0.171
    },
    "matches": 4604,
    "totals": {
@@ -12952,21 +13032,21 @@
    "trust": 0.25
   },
   "cfb": {
-   "training_rows": 30806,
+   "training_rows": 30808,
    "holdout": {
-    "matches": 4621,
-    "rating_log_loss": 0.5078,
+    "matches": 4622,
+    "rating_log_loss": 0.5079,
     "model_log_loss": 0.5067,
     "rating_accuracy": 0.747,
     "model_accuracy": 0.746
    },
    "using": "full",
    "market": {
-    "market_log_loss": 0.5326,
-    "model_log_loss": 0.5951,
+    "market_log_loss": 0.5322,
+    "model_log_loss": 0.5949,
     "best_weight": 0.0,
     "backtest_weight": 0.25,
-    "matches": 1758
+    "matches": 1760
    },
    "backtest": {
     "bets": 88,
@@ -12982,7 +13062,7 @@
     "qb_change": 0.0,
     "epa": 0.0
    },
-   "matches": 31884,
+   "matches": 31886,
    "sport": "Football",
    "label": "College football",
    "trust": 0.25
@@ -13023,15 +13103,15 @@
    "clv_picks": 14
   },
   "watch": {
-   "picks": 1780,
-   "wins": 762,
-   "losses": 1018,
-   "units": -50.76,
-   "staked": 890.0,
+   "picks": 1783,
+   "wins": 763,
+   "losses": 1020,
+   "units": -50.6,
+   "staked": 891.5,
    "roi": -0.057,
-   "beat_price": 0.31,
-   "clv": -0.0048,
-   "clv_picks": 1481
+   "beat_price": 0.309,
+   "clv": -0.0049,
+   "clv_picks": 1483
   }
  },
  "by_expert_lean": {
@@ -13093,57 +13173,18 @@
    "clv_picks": 13
   },
   "W": {
-   "picks": 1780,
-   "wins": 762,
-   "losses": 1018,
-   "units": -50.76,
-   "staked": 890.0,
+   "picks": 1783,
+   "wins": 763,
+   "losses": 1020,
+   "units": -50.6,
+   "staked": 891.5,
    "roi": -0.057,
-   "beat_price": 0.31,
-   "clv": -0.0048,
-   "clv_picks": 1481
+   "beat_price": 0.309,
+   "clv": -0.0049,
+   "clv_picks": 1483
   }
  },
  "watch_open": [
-  {
-   "id": "KXNCAAF1HSPREAD-27JAN01BYUUGA-UGA10:no",
-   "ticker": "KXNCAAF1HSPREAD-27JAN01BYUUGA-UGA10",
-   "side": "no",
-   "event": "KXNCAAF1HSPREAD-27JAN01BYUUGA",
-   "game": "27JAN01BYUUGA",
-   "sport": "Football",
-   "model_key": "cfb",
-   "mtype": "spread_1h",
-   "line": 9.5,
-   "tour": "College Football",
-   "tournament": "BYU at Georgia",
-   "matchup": "BYU at Georgia",
-   "surface": "",
-   "pick": "No: Georgia wins by over 9.5 points",
-   "opponent": "",
-   "market": "No: Georgia wins by over 9.5 points",
-   "price": 0.45,
-   "model_prob": 0.535,
-   "raw_prob": 0.625,
-   "edge": 0.068,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-28T22:20:18.834203+00:00",
-   "expected_end": "2027-01-02T00:00:00+00:00",
-   "start_est": "2027-01-01T21:00:00+00:00",
-   "status": "pending",
-   "latest_price": 0.435,
-   "close_price": 0.435,
-   "pnl": null,
-   "why": "Projected score margin +6.0 (home) and total 26.3. Model gives \"No: Georgia wins by over 9.5 points\" 62%. Blended with the market that's 49% vs a 45% price.",
-   "trend": 0.0,
-   "new_market": true,
-   "trust": 0.25,
-   "sharp_prob": null,
-   "research": "",
-   "sources": [],
-   "expert_lean": "none"
-  },
   {
    "id": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
    "ticker": "KXNCAAF1HTOTAL-27JAN01TEXWAKE-25",
@@ -13210,8 +13251,8 @@
    "expected_end": "2027-01-02T23:30:00+00:00",
    "start_est": "2027-01-02T20:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.335,
-   "close_price": 0.335,
+   "latest_price": 0.325,
+   "close_price": 0.325,
    "pnl": null,
    "why": "Projected score margin -0.5 (home) and total 58.4. Model gives \"No: Memphis wins by over 6.5 points\" 65%. Blended with the market that's 44% vs a 37% price.",
    "trend": 0.0,
@@ -13249,8 +13290,8 @@
    "expected_end": "2027-01-03T00:30:00+00:00",
    "start_est": "2027-01-02T21:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.38,
-   "close_price": 0.38,
+   "latest_price": 0.375,
+   "close_price": 0.375,
    "pnl": null,
    "why": "Jacory Croskey-Merritt: 67 a game lately (last 12 games). Model gives \"Jacory Croskey-Merritt: 55+\" 61%. Blended with the market that's 51% vs a 48% price.",
    "trend": 0.0,
@@ -13288,8 +13329,8 @@
    "expected_end": "2027-01-02T20:00:00+00:00",
    "start_est": "2027-01-02T17:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.36,
-   "close_price": 0.36,
+   "latest_price": 0.345,
+   "close_price": 0.345,
    "pnl": null,
    "why": "Projected score margin -4.1 (home) and total 45.8. Model gives \"Oklahoma wins by over 5.5 points\" 47%. Blended with the market that's 40% vs a 39% price.",
    "trend": 0.0,
@@ -13327,8 +13368,8 @@
    "expected_end": "2027-01-03T00:30:00+00:00",
    "start_est": "2027-01-02T21:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.515,
-   "close_price": 0.515,
+   "latest_price": 0.51,
+   "close_price": 0.51,
    "pnl": null,
    "why": "Projected score margin +12.4 (home) and total 50.1. Model gives \"Over 43.5 points\" 65%. Blended with the market that's 61% vs a 54% price.",
    "trend": -0.005,
@@ -13366,8 +13407,8 @@
    "expected_end": "2027-01-03T03:30:00+00:00",
    "start_est": "2027-01-03T00:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.5,
-   "close_price": 0.5,
+   "latest_price": 0.515,
+   "close_price": 0.515,
    "pnl": null,
    "why": "Projected score margin +8.8 (home) and total 56.5. Model gives \"Over 52.5 points\" 59%. Blended with the market that's 56% vs a 50% price.",
    "trend": 0.0,
@@ -13522,8 +13563,8 @@
    "expected_end": "2027-01-03T21:00:00+00:00",
    "start_est": "2027-01-03T18:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.515,
-   "close_price": 0.515,
+   "latest_price": 0.51,
+   "close_price": 0.51,
    "pnl": null,
    "why": "Projected score margin -1.0 (home) and total 43.2. Forecast 40F, wind 10 mph, rain 0.0 mm. Model gives \"Over 37.5 points\" 66%. Blended with the market that's 54% vs a 50% price.",
    "trend": 0.0,
@@ -13561,8 +13602,8 @@
    "expected_end": "2027-01-03T21:00:00+00:00",
    "start_est": "2027-01-03T18:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.635,
-   "close_price": 0.635,
+   "latest_price": 0.615,
+   "close_price": 0.615,
    "pnl": null,
    "why": "Josh Allen: 36 a game lately (last 12 games). Model gives \"Josh Allen: 15+\" 79%. Blended with the market that's 68% vs a 65% price.",
    "trend": 0.0,
@@ -13639,8 +13680,8 @@
    "expected_end": "2027-01-03T21:00:00+00:00",
    "start_est": "2027-01-03T18:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.515,
-   "close_price": 0.515,
+   "latest_price": 0.485,
+   "close_price": 0.485,
    "pnl": null,
    "why": "Chuba Hubbard: 115 a game lately (last 12 games). Model gives \"Chuba Hubbard: 70+\" 81%. Blended with the market that's 60% vs a 55% price. Price up 4\u00a2 in the last 12 hours.",
    "trend": 0.045,
@@ -13756,8 +13797,8 @@
    "expected_end": "2027-01-04T00:25:00+00:00",
    "start_est": "2027-01-03T21:25:00+00:00",
    "status": "pending",
-   "latest_price": 0.47,
-   "close_price": 0.47,
+   "latest_price": 0.46,
+   "close_price": 0.46,
    "pnl": null,
    "why": "Colston Loveland: 35 a game lately (last 12 games). Model gives \"Colston Loveland: under 50\" 74%. Blended with the market that's 59% vs a 55% price.",
    "trend": 0.0,
@@ -13795,8 +13836,8 @@
    "expected_end": "2027-01-04T04:20:00+00:00",
    "start_est": "2027-01-03T21:25:00+00:00",
    "status": "pending",
-   "latest_price": 0.305,
-   "close_price": 0.305,
+   "latest_price": 0.3,
+   "close_price": 0.3,
    "pnl": null,
    "why": "Projected score margin +14.8 (home) and total 46.4. Forecast 74F, wind 10 mph, rain 0.0 mm. Model gives \"Philadelphia over 14.5 points\" 55%. Blended with the market that's 43% vs a 39% price.",
    "trend": 0.0,
@@ -13847,45 +13888,6 @@
    "expert_lean": "none"
   },
   {
-   "id": "KXEPLSPREAD-27JAN01LEEEVE-LEE2",
-   "ticker": "KXEPLSPREAD-27JAN01LEEEVE-LEE2",
-   "side": "yes",
-   "event": "KXEPLSPREAD-27JAN01LEEEVE",
-   "game": "27JAN01LEEEVE",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "spread",
-   "line": 1.5,
-   "tour": "Premier League",
-   "tournament": "Leeds United vs Everton",
-   "matchup": "Leeds United vs Everton",
-   "surface": "",
-   "pick": "Leeds United wins by more than 1.5 goals",
-   "opponent": "",
-   "market": "Leeds United wins by more than 1.5 goals",
-   "price": 0.29,
-   "model_prob": 0.334,
-   "raw_prob": 0.388,
-   "edge": 0.03,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-31T01:00:47.787306+00:00",
-   "expected_end": "2027-01-01T23:00:00+00:00",
-   "start_est": "2027-01-01T19:30:00+00:00",
-   "status": "pending",
-   "latest_price": 0.265,
-   "close_price": 0.265,
-   "pnl": null,
-   "why": "Expected goals 1.84 vs 0.69 (2.53 total). Model gives \"Leeds United wins by more than 1.5 goals\" 39%. Blended with the market that's 31% vs a 29% price.",
-   "trend": 0.0,
-   "new_market": false,
-   "trust": 0.25,
-   "sharp_prob": null,
-   "research": "",
-   "sources": [],
-   "expert_lean": "none"
-  },
-  {
    "id": "KXNFLPASSYDS-27JAN03INDCLE-INDARICHARDSON5-175:no",
    "ticker": "KXNFLPASSYDS-27JAN03INDCLE-INDARICHARDSON5-175",
    "side": "no",
@@ -13912,8 +13914,8 @@
    "expected_end": "2027-01-03T21:00:00+00:00",
    "start_est": "2027-01-03T18:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.52,
-   "close_price": 0.52,
+   "latest_price": 0.515,
+   "close_price": 0.515,
    "pnl": null,
    "why": "Anthony Richardson: 125 a game lately (last 8 games). Model gives \"Anthony Richardson Sr.: under 175\" 71%. Blended with the market that's 57% vs a 54% price. Price up 4\u00a2 in the last 12 hours.",
    "trend": 0.045,
@@ -13951,8 +13953,8 @@
    "expected_end": "2027-01-02T15:30:00+00:00",
    "start_est": "2027-01-02T12:00:00+00:00",
    "status": "pending",
-   "latest_price": 0.375,
-   "close_price": 0.375,
+   "latest_price": 0.365,
+   "close_price": 0.365,
    "pnl": null,
    "why": "Expected goals 2.33 vs 0.70 (3.04 total). Model gives \"No: Both Teams To Score\" 54%. Blended with the market that's 41% vs a 38% price.",
    "trend": 0.0,
@@ -14146,8 +14148,8 @@
    "expected_end": "2027-01-05T04:15:00+00:00",
    "start_est": "2027-01-05T01:15:00+00:00",
    "status": "pending",
-   "latest_price": 0.34,
-   "close_price": 0.34,
+   "latest_price": 0.355,
+   "close_price": 0.355,
    "pnl": null,
    "why": "C.J. Stroud: 234 a game lately (last 12 games). Model gives \"C.J. Stroud: 250+\" 44%. Blended with the market that's 37% vs a 35% price.",
    "trend": 0.0,
@@ -14185,8 +14187,8 @@
    "expected_end": "2027-01-02T18:00:00+00:00",
    "start_est": "2027-01-02T14:30:00+00:00",
    "status": "pending",
-   "latest_price": 0.605,
-   "close_price": 0.605,
+   "latest_price": 0.595,
+   "close_price": 0.595,
    "pnl": null,
    "why": "Expected goals 2.68 vs 0.87 (3.55 total). Model gives \"Over 2.5 goals scored\" 69%. Blended with the market that's 63% vs a 61% price.",
    "trend": 0.0,
@@ -14315,6 +14317,86 @@
    "expert_lean": "none"
   },
   {
+   "id": "KXLIGAPORTUGALSPREAD-27JAN02SPOSCL-SPO2:no",
+   "ticker": "KXLIGAPORTUGALSPREAD-27JAN02SPOSCL-SPO2",
+   "side": "no",
+   "event": "KXLIGAPORTUGALSPREAD-27JAN02SPOSCL",
+   "game": "27JAN02SPOSCL",
+   "sport": "Soccer",
+   "model_key": "soccer",
+   "mtype": "spread",
+   "line": 1.5,
+   "tour": "Liga Portugal",
+   "tournament": "Sporting CP vs Santa Clara Azores",
+   "matchup": "Sporting CP vs Santa Clara Azores",
+   "surface": "",
+   "pick": "No: Sporting CP wins by more than 1.5 goals",
+   "opponent": "",
+   "market": "No: Sporting CP wins by more than 1.5 goals",
+   "price": 0.53,
+   "model_prob": 0.605,
+   "raw_prob": 0.685,
+   "edge": 0.058,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2027-01-02T01:12:10.271519+00:00",
+   "expected_end": "2027-01-02T23:30:00+00:00",
+   "start_est": "2027-01-02T20:30:00+00:00",
+   "status": "pending",
+   "latest_price": 0.53,
+   "close_price": null,
+   "pnl": null,
+   "why": "Expected goals 1.78 vs 1.00 (2.79 total). Model gives \"No: Sporting CP wins by more than 1.5 goals\" 69%. Blended with the market that's 57% vs a 53% price.",
+   "trend": 0.0,
+   "new_market": false,
+   "trust": 0.25,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none"
+  },
+  {
+   "id": "KXLIGUE1TOTAL-27JAN02TFCANG-3",
+   "ticker": "KXLIGUE1TOTAL-27JAN02TFCANG-3",
+   "side": "yes",
+   "event": "KXLIGUE1TOTAL-27JAN02TFCANG",
+   "game": "27JAN02TFCANG",
+   "sport": "Soccer",
+   "model_key": "soccer",
+   "mtype": "total",
+   "line": 2.5,
+   "tour": "Ligue 1",
+   "tournament": "Toulouse vs Angers",
+   "matchup": "Toulouse vs Angers",
+   "surface": "",
+   "pick": "Over 2.5 goals scored",
+   "opponent": "",
+   "market": "Over 2.5 goals scored",
+   "price": 0.58,
+   "model_prob": 0.632,
+   "raw_prob": 0.689,
+   "edge": 0.035,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2027-01-02T01:12:10.271519+00:00",
+   "expected_end": "2027-01-02T23:00:00+00:00",
+   "start_est": "2027-01-02T20:00:00+00:00",
+   "status": "pending",
+   "latest_price": 0.58,
+   "close_price": null,
+   "pnl": null,
+   "why": "Expected goals 2.74 vs 0.82 (3.55 total). Model gives \"Over 2.5 goals scored\" 69%. Blended with the market that's 60% vs a 58% price.",
+   "trend": -0.005,
+   "new_market": false,
+   "trust": 0.25,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none"
+  }
+ ],
+ "watch_history": [
+  {
    "id": "KXWTAMATCH-27JAN01GRAYEO-GRA",
    "ticker": "KXWTAMATCH-27JAN01GRAYEO-GRA",
    "side": "yes",
@@ -14340,10 +14422,10 @@
    "made": "2027-01-01T19:46:38.552919+00:00",
    "expected_end": "2027-01-02T02:10:00+00:00",
    "start_est": "2027-01-01T22:10:00+00:00",
-   "status": "pending",
+   "status": "loss",
    "latest_price": 0.41,
    "close_price": null,
-   "pnl": null,
+   "pnl": -0.52,
    "why": "Elo 1575 vs 1489 on hard. Won 50% vs 50% of games lately. Form 6-4 vs 5-5. Model 60%, blended with the market 46%, price 41%. Price down 7\u00a2 in the last 12 hours.",
    "trend": -0.069,
    "new_market": false,
@@ -14351,10 +14433,89 @@
    "sharp_prob": null,
    "research": "",
    "sources": [],
-   "expert_lean": "none"
-  }
- ],
- "watch_history": [
+   "expert_lean": "none",
+   "graded": "2027-01-02T01:11:49.897359+00:00"
+  },
+  {
+   "id": "KXEPLSPREAD-27JAN01LEEEVE-LEE2",
+   "ticker": "KXEPLSPREAD-27JAN01LEEEVE-LEE2",
+   "side": "yes",
+   "event": "KXEPLSPREAD-27JAN01LEEEVE",
+   "game": "27JAN01LEEEVE",
+   "sport": "Soccer",
+   "model_key": "soccer",
+   "mtype": "spread",
+   "line": 1.5,
+   "tour": "Premier League",
+   "tournament": "Leeds United vs Everton",
+   "matchup": "Leeds United vs Everton",
+   "surface": "",
+   "pick": "Leeds United wins by more than 1.5 goals",
+   "opponent": "",
+   "market": "Leeds United wins by more than 1.5 goals",
+   "price": 0.29,
+   "model_prob": 0.334,
+   "raw_prob": 0.388,
+   "edge": 0.03,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-31T01:00:47.787306+00:00",
+   "expected_end": "2027-01-01T23:00:00+00:00",
+   "start_est": "2027-01-01T19:30:00+00:00",
+   "status": "win",
+   "latest_price": 0.265,
+   "close_price": 0.265,
+   "pnl": 1.2,
+   "why": "Expected goals 1.84 vs 0.69 (2.53 total). Model gives \"Leeds United wins by more than 1.5 goals\" 39%. Blended with the market that's 31% vs a 29% price.",
+   "trend": 0.0,
+   "new_market": false,
+   "trust": 0.25,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none",
+   "graded": "2027-01-02T01:11:48.768707+00:00"
+  },
+  {
+   "id": "KXNCAAF1HSPREAD-27JAN01BYUUGA-UGA10:no",
+   "ticker": "KXNCAAF1HSPREAD-27JAN01BYUUGA-UGA10",
+   "side": "no",
+   "event": "KXNCAAF1HSPREAD-27JAN01BYUUGA",
+   "game": "27JAN01BYUUGA",
+   "sport": "Football",
+   "model_key": "cfb",
+   "mtype": "spread_1h",
+   "line": 9.5,
+   "tour": "College Football",
+   "tournament": "BYU at Georgia",
+   "matchup": "BYU at Georgia",
+   "surface": "",
+   "pick": "No: Georgia wins by over 9.5 points",
+   "opponent": "",
+   "market": "No: Georgia wins by over 9.5 points",
+   "price": 0.45,
+   "model_prob": 0.535,
+   "raw_prob": 0.625,
+   "edge": 0.068,
+   "tier": "W",
+   "units": 0.5,
+   "made": "2026-12-28T22:20:18.834203+00:00",
+   "expected_end": "2027-01-02T00:00:00+00:00",
+   "start_est": "2027-01-01T21:00:00+00:00",
+   "status": "loss",
+   "latest_price": 0.435,
+   "close_price": 0.435,
+   "pnl": -0.52,
+   "why": "Projected score margin +6.0 (home) and total 26.3. Model gives \"No: Georgia wins by over 9.5 points\" 62%. Blended with the market that's 49% vs a 45% price.",
+   "trend": 0.0,
+   "new_market": true,
+   "trust": 0.25,
+   "sharp_prob": null,
+   "research": "",
+   "sources": [],
+   "expert_lean": "none",
+   "graded": "2027-01-02T01:11:46.928803+00:00"
+  },
   {
    "id": "KXEFLCHAMPIONSHIPGAME-27JAN01WREBOL-WRE",
    "ticker": "KXEFLCHAMPIONSHIPGAME-27JAN01WREBOL-WRE",
@@ -26277,128 +26438,6 @@
    "sources": [],
    "expert_lean": "none",
    "graded": "2026-12-09T01:49:32.403175+00:00"
-  },
-  {
-   "id": "KXEFLCHAMPIONSHIPGAME-26DEC08WBACAR-WBA",
-   "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC08WBACAR-WBA",
-   "side": "yes",
-   "event": "KXEFLCHAMPIONSHIPGAME-26DEC08WBACAR",
-   "game": "26DEC08WBACAR",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "winner",
-   "line": null,
-   "tour": "EFL Championship",
-   "tournament": "West Bromwich vs Cardiff",
-   "matchup": "West Bromwich vs Cardiff",
-   "surface": "",
-   "pick": "West Bromwich to win",
-   "opponent": "",
-   "market": "West Bromwich to win",
-   "price": 0.6,
-   "model_prob": 0.661,
-   "raw_prob": 0.726,
-   "edge": 0.044,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-08T03:29:24.821640+00:00",
-   "expected_end": "2026-12-08T22:45:00+00:00",
-   "start_est": "2026-12-08T19:15:00+00:00",
-   "status": "loss",
-   "latest_price": 0.625,
-   "close_price": 0.625,
-   "pnl": -0.51,
-   "why": "Ratings 1557 (West Brom, home) vs 1359 (Cardiff). Share of chances lately (xG or shots on target) 64% vs 45%. Goal difference last 6: +8 vs -6. Last played Dec 05 vs Dec 05. Model gives the home 73%. Blended with the market that's 63% vs a 60% price. Sharp sportsbook price (Pinnacle) says 59%.",
-   "trend": 0.0,
-   "new_market": false,
-   "trust": 0.27,
-   "sharp_prob": 0.5859,
-   "sharp_source": "Pinnacle",
-   "research": "",
-   "sources": [],
-   "expert_lean": "none",
-   "graded": "2026-12-09T01:49:32.342353+00:00"
-  },
-  {
-   "id": "KXUCLSPREAD-26DEC08VIKFEY-VIK2",
-   "ticker": "KXUCLSPREAD-26DEC08VIKFEY-VIK2",
-   "side": "yes",
-   "event": "KXUCLSPREAD-26DEC08VIKFEY",
-   "game": "26DEC08VIKFEY",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "spread",
-   "line": 1.5,
-   "tour": "Champions League",
-   "tournament": "Viking vs Feyenoord",
-   "matchup": "Viking vs Feyenoord",
-   "surface": "",
-   "pick": "Viking wins by more than 1.5 goals",
-   "opponent": "",
-   "market": "Viking wins by more than 1.5 goals",
-   "price": 0.25,
-   "model_prob": 0.343,
-   "raw_prob": 0.446,
-   "edge": 0.08,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-08T03:29:24.821640+00:00",
-   "expected_end": "2026-12-08T20:45:00+00:00",
-   "start_est": "2026-12-08T17:15:00+00:00",
-   "status": "loss",
-   "latest_price": 0.265,
-   "close_price": 0.265,
-   "pnl": -0.53,
-   "why": "Expected goals 3.00 vs 1.73 (4.73 total). Model gives \"Viking wins by more than 1.5 goals\" 45%. Blended with the market that's 29% vs a 25% price.",
-   "trend": 0.0,
-   "new_market": false,
-   "trust": 0.25,
-   "sharp_prob": null,
-   "research": "",
-   "sources": [],
-   "expert_lean": "none",
-   "graded": "2026-12-09T01:49:32.285620+00:00"
-  },
-  {
-   "id": "KXUCLGAME-26DEC08NAPBRU-BRU",
-   "ticker": "KXUCLGAME-26DEC08NAPBRU-BRU",
-   "side": "yes",
-   "event": "KXUCLGAME-26DEC08NAPBRU",
-   "game": "26DEC08NAPBRU",
-   "sport": "Soccer",
-   "model_key": "soccer",
-   "mtype": "winner",
-   "line": null,
-   "tour": "Champions League",
-   "tournament": "Napoli vs Club Brugge",
-   "matchup": "Napoli vs Club Brugge",
-   "surface": "",
-   "pick": "Club Brugge to win",
-   "opponent": "",
-   "market": "Club Brugge to win",
-   "price": 0.24,
-   "model_prob": 0.277,
-   "raw_prob": 0.325,
-   "edge": 0.025,
-   "tier": "W",
-   "units": 0.5,
-   "made": "2026-12-07T02:27:58.863973+00:00",
-   "expected_end": "2026-12-08T23:00:00+00:00",
-   "start_est": "2026-12-08T19:30:00+00:00",
-   "status": "loss",
-   "latest_price": 0.255,
-   "close_price": 0.255,
-   "pnl": -0.53,
-   "why": "Ratings 1798 (Napoli, home) vs 1850 (Club Brugge). Share of chances lately (xG or shots on target) 60% vs 59%. Goal difference last 6: -2 vs +4. Last played Nov 29 vs Nov 29. Model gives the away 32%. Blended with the market that's 26% vs a 24% price. Sharp sportsbook price (Pinnacle) says 23%.",
-   "trend": 0.0,
-   "new_market": false,
-   "trust": 0.3,
-   "sharp_prob": 0.2346,
-   "sharp_source": "Pinnacle",
-   "research": "",
-   "sources": [],
-   "expert_lean": "none",
-   "graded": "2026-12-09T01:49:32.071199+00:00"
   }
  ],
  "by_tour": {
